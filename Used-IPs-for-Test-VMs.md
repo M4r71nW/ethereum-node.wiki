@@ -15,6 +15,7 @@
 | 10.10.0.124 | monitor-prysm                   | centos | molecule |
 | 10.10.0.126 | monitor-nimbus                  | ubuntu | molecule |
 | 10.10.0.127 | monitor-nimbus                  | centos | molecule |
+| 10.10.0.128 | monitor-geth                    | ubuntu | molecule |
 | 10.10.0.133 | monitor-teku                    | ubuntu | molecule |
 | 10.10.0.134 | monitor-teku                    | centos | molecule |
 | 10.10.0.136 | validator-import-api-lighthouse | ubuntu | molecule |
