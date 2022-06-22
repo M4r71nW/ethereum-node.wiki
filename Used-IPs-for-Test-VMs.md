@@ -38,6 +38,10 @@
 | 10.10.0.153 | validator-delete-api teku       | ubuntu | molecule |
 | 10.10.0.154 | validator-delete-api teku       | centos | molecule |
 | 10.10.0.155 | integration test teku           | ubuntu | JEST     |
+| 10.10.0.156 | validator-list-api lighthouse   | ubuntu | molecule |
+| 10.10.0.157 | validator-list-api nimbus   | ubuntu | molecule |
+| 10.10.0.158 | validator-list-api prysm   | ubuntu | molecule |
+| 10.10.0.159 | validator-list-api teku   | ubuntu | molecule |
 
 
 
