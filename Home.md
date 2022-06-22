@@ -4,7 +4,7 @@
 ### 🍄 Welcome to the Stereum 2.0 wiki! 🍄
 ---
 
-🍄 Stereum is a tool to manage the process of setting up & maintaining an [Ethereum node](https://ethereum.org/en/developers/docs/nodes-and-clients/#what-are-nodes-and-clients) for you and is actively developed by the [RockLogic GmbH](https://rocklogic.at/), who first started to develop on its predecessor in 2019.
+🍄 Stereum is a tool to manage the process of setting up & maintaining an [Ethereum node](https://ethereum.org/en/developers/docs/nodes-and-clients/#what-are-nodes-and-clients) for you with a heavy focus on self sovereignity, privacy and flexibility. Stereum is actively developed by the [RockLogic GmbH](https://rocklogic.at/), who first started to develop on its predecessor in 2019.
 
 🍄 Stereum 2.0 aims to be the most flexible way to leverage your Ethereum node for staking, data science, development or your own personal use case. We hope to explore every hermit’s dream with you! 
 
