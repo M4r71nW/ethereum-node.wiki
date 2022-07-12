@@ -6,7 +6,9 @@ Stereum Launcher connects via SSH to the host to run commands, using either:
 ## Privilege escalation
 Most of the commands run by Stereum Launcher are wrapped to escalate priviliges, following this schema:
 ```
-sudo bash -c "cat /etc/stereum/ethereum2.yaml"
+sudo -u 'root' -i <<'=====EOF'
+cat /etc/stereum/ethereum2.yaml
+=====EOF
 ```
 
 # SSH tunnels
