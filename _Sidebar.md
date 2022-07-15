@@ -3,7 +3,7 @@
 ***
 
 ### Technical Architecture
-- [Overview](https://github.com/stereum-dev/ethereum-node/wiki/Technical-Architecture)
+- [Overview](https://github.com/stereum-dev/ethereum-node/wiki/Technical-Architecture-(Overview))
 - [SSH](https://github.com/stereum-dev/ethereum-node/wiki/SSH)
 
 ***
