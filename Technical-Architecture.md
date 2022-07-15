@@ -42,5 +42,3 @@ Some docker containers use p2p technology to connect to networks or protocols. I
 
 ### Volumes
 Services need to persist data in order to preserve the state of their workings. There is also a need to share secrets across services, e. g. JWT for bi-directional communication between execution & consensus client, read more on this ["The Merge: bi-directional communication for el & cl"](https://github.com/stereum-dev/ethereum-node/issues/488).
-
-## (Unattended) updates
