@@ -2,6 +2,9 @@ Updates can be triggered manually by the user via the Launcher or automatically 
 
 Both methods call `./controls/unattended-update.sh` which is installed on the Stereum installation path in the subdirectory `ansible`. The script calls 3 ansible playbook/roles in consecutive order:
 
+### Role: `update-os`
+This role updates the operating system (e. g. with `apt`) and reboots if necessary. If the option `stereum.only_os_updates` is set to `true` then no other updates will be installed otherwise the script `stereum-services-update.sh` is triggered (immediately or after reboot via cron) to proceed with updating other components as well.
+
 ### Role: `update-stereum`
 This role updates the Ansible roles to the latest version by using the latest commit hash of the update metadata.
 
