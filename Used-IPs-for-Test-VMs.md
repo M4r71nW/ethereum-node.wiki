@@ -42,7 +42,6 @@
 | 10.10.0.157 | validator-list-api nimbus   | ubuntu | molecule |
 | 10.10.0.158 | validator-list-api prysm   | ubuntu | molecule |
 | 10.10.0.159 | validator-list-api teku   | ubuntu | molecule |
-| 10.10.0.160 | manage-service notifications   | ubuntu | molecule |
 
 
 
