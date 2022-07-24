@@ -1,4 +1,4 @@
-A Test Case is a set of actions executed to verify the functionality of a particular feature or of a software application in. A Test Case contains test steps, test data, precondition, postcondition developed for specific test scenario to verify any requirement. The test case includes specific variables or conditions, which can be used to compare expected and actual results to determine whether Stereum is functioning as per the requirements of the user. 
+A "Test Case" is a set of actions executed to verify the functionality of a particular feature or of a software application in. A Test Case contains test steps, test data, precondition, postcondition developed for specific test scenario to verify any requirement. The test case includes specific variables or conditions, which can be used to compare expected and actual results to determine whether Stereum is functioning as per the requirements of the user. 
 
 ## SCENARIO: LOGIN 
 
@@ -23,6 +23,13 @@ Test Case # | Test Case Description | Test Steps | Expected Result | Actual Resu
 WP-01 | Check response of the "Operating System" UI element on login into Stereum on a supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should show the name of the operating system as well as give positive feedback (green – thumbs up) |   |  
 WP-02 |  Check response of the "Operating System" UI element on login into Stereum on a non-supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should give the user feedback (red – thumbs down)  to show them that their OS choice is not supported|   |  
 
+## SCENARIO: ONE CLICK INSTALLER - PRESET SELECTION
+
+Test Case # | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
+-- | -- | -- | -- | -- | --
+PS-01 | Check response of choosing the - "Staking" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Testnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be testnet |   |  
+PS-02 | Check response of choosing the - "Staking" pre-set for Mainnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be mainnet |   |  
+PS-03 | Check response of choosing the - "SSV Network" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & SSV Network (as Validator Client), as well as Grafana and Prometheus The network displayed as chosen should be testnet. |   |  
 
 
 
