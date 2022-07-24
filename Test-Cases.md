@@ -1,4 +1,5 @@
 A "Test Case" is a set of actions executed to verify the functionality of a particular feature or of a software application in. A Test Case contains test steps, test data, precondition, postcondition developed for specific test scenario to verify any requirement. The test case includes specific variables or conditions, which can be used to compare expected and actual results to determine whether Stereum is functioning as per the requirements of the user. 
+<br>
 
 ## SCENARIO: LOGIN 
 
@@ -15,6 +16,8 @@ L-08 | Check response on saving a valid server connection (Servername, I
 L-09 | Check response on saving an invalid server connection  (Servername, IP & Username) | 1) Define servername <br> 2) Enter IP <br>3) Enter username  <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
 L-10 | Check response on saving an empty server connection into the launcher (Servername, IP & Username) | 1) Define servername <br>2) Enter IP <br>3) Enter username <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
 L-11 | Check response on deleting a saved server connection | 1) Select a saved server connection from the drop down menu <br> 2) Press the delete/trash icon on the server page | Stereum deletes the saved server connection from the drop down menu |   |  
+<br>
+<br>
 
 ## SCENARIO: WELCOME PAGE SELECTION 
 
@@ -22,6 +25,8 @@ Test Case # | Test Case Description | Test Steps | Expected Result | Actual Resu
 -- | -- | -- | -- | -- | --
 WP-01 | Check response of the "Operating System" UI element on login into Stereum on a supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should show the name of the operating system as well as give positive feedback (green – thumbs up) |   |  
 WP-02 |  Check response of the "Operating System" UI element on login into Stereum on a non-supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should give the user feedback (red – thumbs down)  to show them that their OS choice is not supported|   |  
+<br>
+<br>
 
 ## SCENARIO: ONE CLICK INSTALLER - PRESET SELECTION
 
