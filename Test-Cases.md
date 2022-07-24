@@ -19,7 +19,7 @@ L-11 | Check response on deleting a saved server connection | 1) Select a
 <br>
 <br>
 
-## SCENARIO: WELCOME PAGE SELECTION 
+## SCENARIO: WELCOME PAGE - OS REQUIREMENTS
 
 Test Case # | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
 -- | -- | -- | -- | -- | --
