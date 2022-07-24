@@ -36,9 +36,9 @@ PS-01 | Check response of choosing the - "Staking" pre-set for Testnet |
 PS-02 | Check response of choosing the - "Staking" pre-set for Mainnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be mainnet |   |  
 PS-03 | Check response of choosing the - "SSV Network" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & SSV Network (as Validator Client), as well as Grafana and Prometheus The network displayed as chosen should be testnet. |   |
  
+<br>
+<br>
 
-<br>
-<br>
 ## ONE CLICK INSTALLATION
 
 Test Case # | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
@@ -53,9 +53,7 @@ OCI – 07 | Check response on setting up a SSV network operator node  
 OCI – 08 | Check response on setting up a SSV network operator node on a CentOS server with the One Click Installation option  – Network: Testnet - SSV preset | 1) Prepare a fresh CentOS server  <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking preset option  <br>6) Check the Task Manager (bottom left) <br>7) Open up the appearing SSV Registration Module on the top <br>8) Copy and save your generated operator key <br>9) Register your operator key on the following website: https://app.prater.ssv.network/ and join as a node operator | One Click Installer option chosen plugins defined for the SSV Network preset & testnet usage are installed on the server & started, as well as the chosen options displayed in the UI |   |  
 OCI – 10 | Check response on setting up a SSV network operator node on a server with a non-supported OS with the One Click Installation option – Network: Testnet - SSV preset | 1) Prepare a fresh non-supported server  <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking preset option  <br>6) Check the Task Manager (bottom left) <br>7) Open up the appearing SSV Registration Module on the top <br>8) Copy and save your generated operator key <br>9) Register your operator key on the following website: https://app.prater.ssv.network/ and join as a node operator| The node will not sucessfully be set up, the node will not be functional and there will be some sort of error. |   |  
 
-<!--EndFragment-->
-</body>
-</html>  
+
 
 
 
