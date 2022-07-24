@@ -1,4 +1,4 @@
-A Test Case is a set of actions executed to verify the functionality of a particular feature or of a software application in. A Test Case contains test steps, test data, precondition, postcondition developed for specific test scenario to verify any requirement. The test case includes specific variables or conditions, using which can be used to compare expected and actual results to determine whether a software product is functioning as per the requirements of the user. 
+A Test Case is a set of actions executed to verify the functionality of a particular feature or of a software application in. A Test Case contains test steps, test data, precondition, postcondition developed for specific test scenario to verify any requirement. The test case includes specific variables or conditions, which can be used to compare expected and actual results to determine whether Stereum is functioning as per the requirements of the user. 
 
 ## SCENARIO: LOGIN 
 
