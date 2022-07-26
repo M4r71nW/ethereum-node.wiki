@@ -2,8 +2,7 @@ A "Test Case" is a set of actions executed to verify the functionality of a part
 
 This is a overview of the test scenarios:   
 
-LOGIN PAGE
-* Login
+* LOGIN PAGE
 * WELCOME PAGE
 * WELCOME PAGE - PRE-SET SELECTION
 * WELCOME PAGE - ONE CLICK INSTALLATION
@@ -18,7 +17,7 @@ The written out tests scenarios are designed to be extensive and therefore might
 
 
 
-## SCENARIO: LOGIN 
+## LOGIN 
 
 Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail
 -- | -- | -- | -- | -- | -- | --
@@ -36,27 +35,27 @@ L-11 | Delete Server Connection | Check response on deleting a saved serve
 <br>
 <br>
 
-## SCENARIO: WELCOME PAGE
+## WELCOME PAGE
 
-Test Case # | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
--- | -- | -- | -- | -- | --
-WP-01 | Check response of the "Operating System" UI element on login into Stereum on a supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should show the name of the operating system as well as give positive feedback (green – thumbs up) |   |  
-WP-02 |  Check response of the "Operating System" UI element on login into Stereum on a non-supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should give the user feedback (red – thumbs down)  to show them that their OS choice is not supported|   |  
+Test Case # |Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
+-- | -- | -- | -- | -- | -- | --
+WP-01 | OS Support Check with Supported OS|  Check response of the "Operating System" UI element on login into Stereum on a supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should show the name of the operating system as well as give positive feedback (green – thumbs up) |   |  
+WP-02 | OS Support Check with Non-Supported OS | Check response of the "Operating System" UI element on login into Stereum on a non-supported OS | 1) Prepare a fresh server with one of the supported OS <br>2) Log into server with Stereum <br>3) Check "Operating System" UI element | The "Operating System" UI element should give the user feedback (red – thumbs down)  to show them that their OS choice is not supported|   |  
 <br>
 <br>
 
-## SCENARIO: PRE-SET SELECTION 
+## WELCOME PAGE - PRE-SET SELECTION 
 
-Test Case # | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
--- | -- | -- | -- | -- | --
-PS-01 | Check response of choosing the - "Staking" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Testnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be testnet |   |  
-PS-02 | Check response of choosing the - "Staking" pre-set for Mainnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be mainnet |   |  
-PS-03 | Check response of choosing the - "SSV Network" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & SSV Network (as Validator Client), as well as Grafana and Prometheus The network displayed as chosen should be testnet. |   |
+Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
+-- | -- | -- | -- | -- | -- | --
+PS-01 | Welcome Page - Testnet & Staking Pre-Set Selection | Check response of choosing the - "Staking" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Testnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be testnet |   |  
+PS-02 | Welcome Page - Mainnet & Staking Pre-Set Selection | Check response of choosing the - "Staking" pre-set for Mainnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be mainnet |   |  
+PS-03 | Welcome Page - Testnet & SSV Network Pre-Set Selection |  Check response of choosing the - "SSV Network" pre-set for Testnet | 1) Prepare a fresh server with one of the supported OS <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & SSV Network (as Validator Client), as well as Grafana and Prometheus The network displayed as chosen should be testnet. |   |
  
 <br>
 <br>
 
-## ONE CLICK INSTALLATION
+## WELCOME PAGE - ONE CLICK INSTALLATION
 
 Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
 -- | -- | -- | -- | -- | -- | --
