@@ -89,4 +89,4 @@ CI - 06 | Custom Installation – Non-Supported Server OS – Testnet & SSV N
 
 ## STAKING PAGE
 
-## STEREUM SETTINGS
+## APPLICATION SETTINGS
