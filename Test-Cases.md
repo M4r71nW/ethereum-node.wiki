@@ -2,10 +2,7 @@ A "Test Case" is a set of actions executed to verify the functionality of a part
 
 This is a overview of the test scenarios:   
 
-SERVER CONNECTION 
 * LOGIN
-
-**FRESH SERVER**
 * WELCOME PAGE
 * PRE-SET SELECTION
 * ONE CLICK INSTALLATION
