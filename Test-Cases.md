@@ -52,8 +52,7 @@ Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Res
 PS-01 | Welcome Page - Testnet & Staking Pre-Set Selection | Check response of choosing the - "Staking" pre-set for Testnet | 1) Prepare a fresh server <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Testnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be testnet |   |  
 PS-02 | Welcome Page - Mainnet & Staking Pre-Set Selection | Check response of choosing the - "Staking" pre-set for Mainnet | 1) Prepare a fresh server <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose Mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & Validator Client, as well as Grafana and Prometheus. The network displayed as chosen should be mainnet |   |  
 PS-03 | Welcome Page - Testnet & SSV Network Pre-Set Selection |  Check response of choosing the - "SSV Network" pre-set for Testnet | 1) Prepare a fresh server <br>2) Open Stereum  <br>3) Log into your server  <br>4) Choose the One Click Installer Option as installation option. <br>5) Choose mainnet as Network & the Staking pre-set option  <br>6) Check plugin list | The item listed after choosing the staking pre-set should consist of Execution Client, Consensus Client & SSV Network (as Validator Client), as well as Grafana and Prometheus The network displayed as chosen should be testnet. |   |
- 
-<br>
+
 <br>
 
 ## WELCOME PAGE - ONE CLICK INSTALLATION
