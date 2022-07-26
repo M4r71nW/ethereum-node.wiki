@@ -2,11 +2,47 @@ A "Test Case" is a set of actions executed to verify the functionality of a part
 
 This is a overview of the test scenarios:   
 
-* LOGIN
+LOGIN PAGE
+* Login
+     *  Valid
+     *  Invalid 
+     *  Empty 
+<br>
+  
+* SSH  
+     *  Valid
+     *  Invalid 
+     *  Empty 
+  * Correct 
+
+Incorrect 
+
+Empty  
+
+ 
+
+Save Connection 
+
+Save Correct Connection 
+
+Save Incorrect Connection 
+
+Save Empty 
+
+ 
+
+Delete Connection 
+
+ 
 * WELCOME PAGE
-* PRE-SET SELECTION
-* ONE CLICK INSTALLATION
-* CUSTOM INSTALLATION
+* WELCOME PAGE - PRE-SET SELECTION
+* WELCOME PAGE - ONE CLICK INSTALLATION
+* NODE PAGE
+* EDIT NODE PAGE
+* EDIT NODE PAGE - PRE-SET SELECTION
+* EDIT NODE PAGE - CUSTOM INSTALLATION
+* EDIT NODE PAGE - ONE CLICK INSTALLATION
+* CONTROL PAGE
 
 The written out tests scenarios are designed to be extensive and therefore might seem overwhelming - just be aware that it is likely that you are able to do multiple at the same time! The scenarios are created & categorized according to their application pages. The simplest way to test, is just to first look through the list to get a feel how it is build up and organised (f.e. staking related stuff is more likely to be in similar numerical positions in all applicable categories - Testnet Staking usually on the 1# position).  
 
@@ -14,19 +50,19 @@ The written out tests scenarios are designed to be extensive and therefore might
 
 ## SCENARIO: LOGIN 
 
-Test Case # | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail
--- | -- | -- | -- | -- | --
-L-01 | Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path <br> 4) Click Login | The user successfully logs into their server, landing on the installation option page |   |  
-L-02 | Check response on entering invalid IP, Username or Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | Stereum throws an error message, prompting the user to try again |   |  
-L-03 | Check response on login with empty login details. | 1) Click Login | Stereum throws an error message, prompting the user to try again |   |  
-L-04 | PRIOR NODE INSTALLED:  Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | The user successfully logs into their server and prior installed Node, landing at the "Node page" |   |  
-L-05 | PRIOR NODE INSTALLED:  Check response on entering invalid IP, Username or Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
-L-06 | Check response on using a valid IP, Username and SSH Key | 1) Set up SSH Key connection for server <br> 2) Press the SSH Key slider to change login mode from password based to SSH based <br> 3) Click the Key Location textbox and select your SSH key's path <br> 4) Click Login | The user successfully logs into their server, landing on the installation option page |   |  
-L-07 | Check response on using an invalid IP, Username or SSH Key | 1) Press the SSH Key slider to change login mode from password based to SSH based <br> 2) Click the Key Location textbox and select an invalid SSH key's path <br> 3) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
-L-08 | Check response on saving a valid server connection (Servername, IP & Username) | 1) Define server name <br> 2) Enter IP <br>3) Enter username <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
-L-09 | Check response on saving an invalid server connection  (Servername, IP & Username) | 1) Define server name <br> 2) Enter IP <br>3) Enter username  <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
-L-10 | Check response on saving an empty server connection into the launcher (Servername, IP & Username) | 1) Define server name <br>2) Enter IP <br>3) Enter username <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
-L-11 | Check response on deleting a saved server connection | 1) Select a saved server connection from the drop down menu <br> 2) Press the delete/trash icon on the server page | Stereum deletes the saved server connection from the drop down menu |   |  
+Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail
+-- | -- | -- | -- | -- | -- | --
+L-01 | Valid Login | Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path <br> 4) Click Login | The user successfully logs into their server, landing on the installation option page |   |  
+L-02 | Invalid Login | Check response on entering invalid IP, Username or Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | Stereum throws an error message, prompting the user to try again |   |  
+L-03 | Empty Login| Check response on login with empty login details. | 1) Click Login | Stereum throws an error message, prompting the user to try again |   |  
+L-04 | Valid Login into Existing Node | PRIOR NODE INSTALLED:  Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / define SSH Key path 4) Click Login | The user successfully logs into their server and prior installed Node, landing at the "Node page" |   |  
+L-05 | Invalid Login into Existing Node | PRIOR NODE INSTALLED:  Check response on entering invalid password / SSH Key | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
+L-06 | SSH Key Login | Check response on using a valid IP, Username and SSH Key | 1) Set up SSH Key connection for server <br> 2) Press the SSH Key slider to change login mode from password based to SSH based <br> 3) Click the Key Location textbox and select your SSH key's path <br> 4) Click Login |  The user successfully logs into their server, landing on the installation option page |   |  
+L-07 | Invalid SSH Key Login |Check response on using an invalid SSH Key | 1) Press the SSH Key slider to change login mode from password-based to SSH-based <br> 2) Click the Key Location textbox and select an invalid SSH key's path <br> 3) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
+L-08 | Save Valid Server Connection |Check response on saving a valid server connection (Servername, IP & Username) | 1) Define server name <br> 2) Enter IP <br>3) Enter username <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
+L-09 | Save Invalid Server Connection | Check response on saving an invalid server connection  (Servername, IP & Username) | 1) Define server name <br> 2) Enter IP <br>3) Enter username  <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
+L-10 | Save Empty Server Connection | Check response on saving an empty server connection into the launcher (Servername, IP & Username) | 1) Define server name <br>2) Enter IP <br>3) Enter username <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
+L-11 | Delete Server Connection | Check response on deleting a saved server connection | 1) Select a saved server connection from the drop down menu <br> 2) Press the delete/trash icon on the server page | Stereum deletes the saved server connection from the drop down menu |   |  
 <br>
 <br>
 
