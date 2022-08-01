@@ -13,3 +13,8 @@
 ### Tests
 - [IPs of Test VMs](https://github.com/stereum-dev/ethereum-node/wiki/Used-IPs-for-Test-VMs)
 - [Test Cases](https://github.com/stereum-dev/ethereum-node/wiki/Test-Cases)
+
+***
+
+### Settings
+- [Client Settings Overview]()
