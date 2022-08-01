@@ -16,5 +16,5 @@
 
 ***
 
-### Settings
+### Stereum Settings
 - [Client Settings Overview]()
