@@ -2,11 +2,13 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 <br>
 
-### ALL 
----
+## 🍄 ALL 
   * Expert Mode 
 
 <br>
+<br>
+
+## 🍄 BROAD
 <br>
 
 ### EXECUTION CLIENTs
@@ -15,7 +17,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 * RPC Endpoint Port
 <br>
 
-### CONSENSUS CLIENTs
+###  CONSENSUS CLIENTs
 ---
 * API Binding
 
@@ -23,12 +25,14 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 <br>
 
-#### TEKU 
+
+## 🍄 SPECIFIC
+### TEKU 
 ---
 * RAM Usage Limit
 
 <br>
 
-#### NETHERMIND
+### NETHERMIND
 ---
 * RAM Usage Limit
