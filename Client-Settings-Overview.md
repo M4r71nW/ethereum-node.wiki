@@ -4,7 +4,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### ALL 
 ---
-  * Expert Mode
+  * Expert Mode 
 
 <br>
 <br>
