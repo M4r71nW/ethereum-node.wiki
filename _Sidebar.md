@@ -17,4 +17,4 @@
 ***
 
 ### Stereum Settings
-- [Client Settings Overview]()
+- [Client Settings Overview](https://github.com/stereum-dev/ethereum-node/wiki/Client-Settings-Overview)
