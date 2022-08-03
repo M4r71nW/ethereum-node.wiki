@@ -13,13 +13,13 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### EXECUTION CLIENTs
 ---
-* Prunning
-* RPC Endpoint Port
+* Initiate Prunning
+* Set RPC Endpoint Port
 <br>
 
 ###  CONSENSUS CLIENTs
 ---
-* API Binding
+* Set API Binding
 
 <br>
 <br>
