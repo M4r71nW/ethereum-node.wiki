@@ -29,13 +29,13 @@ This page documents all possible plug-in setting modifications, that are abstrac
 ## 🍄 SPECIFIC
 ### TEKU 
 ---
-* RAM Usage Limit
+* Change RAM Usage Limit
 
 <br>
 
 ### NETHERMIND
 ---
-* RAM Usage Limit
+* Change RAM Usage Limit
 
 
 <br>
