@@ -8,7 +8,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 <br>
 
-## 🍄 BROAD
+## 🍄 PLUG-IN CATEGORY
 <br>
 
 ### EXECUTION CLIENTs
