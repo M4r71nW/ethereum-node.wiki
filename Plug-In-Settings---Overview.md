@@ -3,7 +3,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 
 ## 🍄 ALL 
-  * Expert Mode 
+  * Enter Expert Mode 
 
 <br>
 <br>
