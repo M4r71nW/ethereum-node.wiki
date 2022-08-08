@@ -17,6 +17,6 @@
 ***
 
 ### Commands & Settings In-Application
-- [Plug-In Settings - Overview](https://github.com/stereum-dev/ethereum-node/wiki/Client-Settings-Overview)
+- [Plug-In Settings - Overview](https://github.com/stereum-dev/ethereum-node/wiki/Plug-In-Settings---Overview)
 
 ***
