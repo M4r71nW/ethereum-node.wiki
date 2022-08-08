@@ -8,17 +8,19 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 <br>
 
-## 🍄 PLUG-IN CATEGORY
+## 🍄 PER PLUG-IN CATEGORY
 <br>
 
 ### EXECUTION CLIENTs
 ---
+* ReSync Client
 * Initiate Prunning
 * Set RPC Endpoint Port
 <br>
 
 ###  CONSENSUS CLIENTs
 ---
+* ReSync Client
 * Set API Binding
 
 <br>
