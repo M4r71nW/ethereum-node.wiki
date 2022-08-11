@@ -17,6 +17,6 @@
 ***
 
 ### In-Application Overview
-- [Plug-In Setting Options](https://github.com/stereum-dev/ethereum-node/wiki/Plug-In-Settings---Overview)
+- [Plug-In Setting Options](https://github.com/stereum-dev/ethereum-node/wiki/Plug-In-Setting-Options)
 
 ***
