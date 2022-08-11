@@ -18,10 +18,15 @@ This page documents all possible plug-in setting modifications, that are abstrac
 * Set RPC Endpoint Port
 <br>
 
-###  CONSENSUS CLIENTs
+### CONSENSUS CLIENTs
 ---
 * ReSync Client
 * Set API Binding
+<br>
+
+### VALIDATOR CLIENTs
+---
+*Block Fee Recipient
 
 <br>
 <br>
