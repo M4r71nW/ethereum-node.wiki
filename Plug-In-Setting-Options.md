@@ -26,7 +26,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### VALIDATOR CLIENTs
 ---
-*Block Fee Recipient
+* Block Fee Recipient
 
 <br>
 <br>
