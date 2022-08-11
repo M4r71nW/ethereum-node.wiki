@@ -13,14 +13,14 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### EXECUTION CLIENTs
 ---
-* ReSync Client
+* Blockchain Data
 * Initiate Prunning
 * Set RPC Endpoint Port
 <br>
 
 ### CONSENSUS CLIENTs
 ---
-* ReSync Client
+* Blockchain Data
 * Set API Binding
 <br>
 
