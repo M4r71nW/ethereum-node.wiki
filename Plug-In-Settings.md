@@ -3,7 +3,8 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 
 ## 🍄 ALL 
-  * Open Expert Mode 
+- [ ] Open Log Page
+- [ ] Open Expert Mode 
 
 <br>
 <br>
@@ -13,15 +14,15 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### EXECUTION CLIENTs
 ---
-* Blockchain Data
-* Initiate Prunning
-* Set RPC Endpoint Port
+* ReSync Client Blockchaindata
+* Prunning
+* RPC Endpoint Port
 <br>
 
 ### CONSENSUS CLIENTs
 ---
-* Blockchain Data
-* Set API Binding
+* ReSync Client Blockchaindata
+* Data API 
 <br>
 
 ### VALIDATOR CLIENTs
