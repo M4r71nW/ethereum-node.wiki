@@ -3,8 +3,8 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 
 ## 🍄 ALL 
-- [ ] Open Log Page
-- [ ] Open Expert Mode 
+- Log Page  | Open 
+- Expert Mode  | Open
 
 <br>
 <br>
@@ -14,20 +14,20 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### EXECUTION CLIENTs
 ---
-* ReSync Client Blockchaindata
-* Prunning
-* RPC Endpoint Port
+* ReSync Client Blockchaindata | Genesis
+* Prunning  | Initiate (Start)
+* RPC Endpoint Port  | Input [Port]
 <br>
 
 ### CONSENSUS CLIENTs
 ---
-* ReSync Client Blockchaindata
-* Data API 
+* ReSync Client Blockchaindata | Genesis / Checkpoint Sync
+* Data API | Input
 <br>
 
 ### VALIDATOR CLIENTs
 ---
-* Block Fee Recipient
+* Block Fee Recipient | Input [Ethereum Address]
 
 <br>
 <br>
@@ -37,7 +37,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 ## 🍄 SPECIFIC
 ### TEKU 
 ---
-* Change RAM Usage Limit
+* Change RAM Usage Limit | 
 
 <br>
 
