@@ -3,8 +3,8 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 
 ## 🍄 ALL 
-- Log Page  | Open 
-- Expert Mode  | Open
+* Log Page  | Open 
+* Expert Mode  | Open
 
 <br>
 <br>
@@ -15,13 +15,13 @@ This page documents all possible plug-in setting modifications, that are abstrac
 ### EXECUTION CLIENTs
 ---
 * ReSync Client Blockchaindata | Genesis
-* Prunning  | Initiate (Start)
+* Prunning  | Initiate (Start) Prunning
 * RPC Endpoint Port  | Input [Port]
 <br>
 
 ### CONSENSUS CLIENTs
 ---
-* ReSync Client Blockchaindata | Genesis / Checkpoint Sync
+* ReSync Client Blockchaindata | Iniate ReSync (delete database), start syncing from Genesis / Checkpoint Sync
 * Data API | Input
 <br>
 
