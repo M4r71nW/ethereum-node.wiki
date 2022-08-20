@@ -25,6 +25,7 @@ This page documents all possible plug-in setting modifications, that are abstrac
 * Data API | Input
 <br>
 
+
 ### VALIDATOR CLIENTs
 ---
 * Block Fee Recipient | Input [Ethereum Address]
@@ -37,15 +38,19 @@ This page documents all possible plug-in setting modifications, that are abstrac
 ## 🍄 SPECIFIC
 ### TEKU 
 ---
-* Change RAM Usage Limit | 
+* Change RAM Usage Limit | 4 / 8 / 16 / 32
+<br>
 
+### LIGHTHOUSE
+---
+* Slasher Database Size  | Input
 <br>
 
 ### NETHERMIND
 ---
-* Change RAM Usage Limit
-
-
+* Change RAM Usage Limit  |  4 / 8 / 16 / 32
 <br>
+
+
 <br>
 <br>
