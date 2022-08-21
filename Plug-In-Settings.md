@@ -36,12 +36,12 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 
 ## 🍄 SPECIFIC
-### TEKU 
+### TEKU (CC)
 ---
 * Change RAM Usage Limit | 4 / 8 / 16 / 32
 <br>
 
-### LIGHTHOUSE
+### LIGHTHOUSE (CC)
 ---
 * Slasher Database Size  | Input
 <br>
