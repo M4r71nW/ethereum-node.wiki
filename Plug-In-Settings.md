@@ -12,21 +12,21 @@ This page documents all possible plug-in setting modifications, that are abstrac
 ## 🍄 PER PLUG-IN CATEGORY
 <br>
 
-### EXECUTION CLIENTs
+### EXECUTION CLIENTs 
 ---
 * ReSync Client Blockchaindata | Genesis
 * Prunning  | Initiate (Start) Prunning
 * RPC Endpoint Port  | Input [Port]
 <br>
 
-### CONSENSUS CLIENTs
+### CONSENSUS CLIENTs 
 ---
 * ReSync Client Blockchaindata | Iniate ReSync (delete database), start syncing from Genesis / Checkpoint Sync
 * Data API | Input
 <br>
 
 
-### VALIDATOR CLIENTs
+### VALIDATOR CLIENTs 
 ---
 * Block Fee Recipient | Input [Ethereum Address]
 
