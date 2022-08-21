@@ -52,7 +52,9 @@ This page documents all possible plug-in setting modifications, that are abstrac
 <br>
 
 ### SSV Network
+---
 * SSV Network Config | Edit SSV Network additional Config YAML
+<br>
 
 <br>
 <br>
