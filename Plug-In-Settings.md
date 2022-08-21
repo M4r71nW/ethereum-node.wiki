@@ -51,6 +51,8 @@ This page documents all possible plug-in setting modifications, that are abstrac
 * Change RAM Usage Limit  |  4 / 8 / 16 / 32
 <br>
 
+### SSV Network
+* SSV Network Config | Edit SSV Network additional Config YAML
 
 <br>
 <br>
