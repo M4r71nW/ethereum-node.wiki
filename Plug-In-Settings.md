@@ -14,13 +14,13 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 ### EXECUTION CLIENTs 
 ---
-* ReSync Client Blockchaindata | Genesis
+* ReSync Client Blockchaindata | Initiate sync from Genesis
 * RPC Endpoint Port  | Input [Port]
 <br>
 
 ### CONSENSUS CLIENTs 
 ---
-* ReSync Client Blockchaindata | Iniate ReSync (delete database), start syncing from Genesis / Checkpoint Sync
+* ReSync Client Blockchaindata | Initiate sync from Genesis / Checkpoint Sync
 * Data API | Input
 <br>
 
