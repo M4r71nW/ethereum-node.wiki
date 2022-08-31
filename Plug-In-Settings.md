@@ -15,7 +15,6 @@ This page documents all possible plug-in setting modifications, that are abstrac
 ### EXECUTION CLIENTs 
 ---
 * ReSync Client Blockchaindata | Genesis
-* Prunning  | Initiate (Start) Prunning
 * RPC Endpoint Port  | Input [Port]
 <br>
 
@@ -36,6 +35,22 @@ This page documents all possible plug-in setting modifications, that are abstrac
 
 
 ## 🍄 SPECIFIC
+
+### GETH
+---
+* Prunning  | Initiate (Start) Prunning
+<br>
+
+### NETHERMIND
+---
+* Auto-Prunning | Enable / Disable
+* Change RAM Usage Limit  |  4 / 8 / 16 / 32
+<br>
+
+### HYPERLEDGER BESU
+* Auto-Prunning | Enable / Disable
+<br>
+
 ### TEKU (CC)
 ---
 * Change RAM Usage Limit | 4 / 8 / 16 / 32
@@ -46,10 +61,6 @@ This page documents all possible plug-in setting modifications, that are abstrac
 * Slasher Database Size  | Input
 <br>
 
-### NETHERMIND
----
-* Change RAM Usage Limit  |  4 / 8 / 16 / 32
-<br>
 
 ### SSV NETWORK
 ---
