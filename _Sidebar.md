@@ -23,6 +23,7 @@
 
 ### Contribution
 - [Credits](https://github.com/stereum-dev/ethereum-node/wiki/Credits)
-  - [Contributors]()
+  - [Contributors](https://github.com/stereum-dev/ethereum-node/wiki/Credits#contributors)
   - [Testers](https://github.com/stereum-dev/ethereum-node/wiki/Credits#testers)
-  - [Donators]()
+  - [Donators](https://github.com/stereum-dev/ethereum-node/wiki/Credits#financial-contributors)
+  - [Translators](https://github.com/stereum-dev/ethereum-node/wiki/Credits#translators)
