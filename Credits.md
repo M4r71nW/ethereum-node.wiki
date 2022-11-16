@@ -16,7 +16,9 @@ We hope to build this out and let the users contributing the most to have a stro
 
 Rewards given out for merging PR to improve Stereum's codebase
 
+
 ### Time Gated - Contribution POAPs 
+------
 earned by making a single PR in the respective year. 
 
 2021 | Token ID | 121 <br>
