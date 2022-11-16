@@ -22,4 +22,5 @@
 ***
 
 ### Credit Page
-- Contribution Program - [BETA] Tester Set - 2022 - Tier Distribution - Coming End of December 2022
+- Contribution Program 
+   - [BETA Tester Set - 2022 - Tier Distribution](- Coming End of December 2022)
