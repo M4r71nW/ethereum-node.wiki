@@ -53,3 +53,10 @@ Github Account | Issues Created | Tier Ranking
 <br>
 
 ## Translators 
+
+
+<br>
+<br>
+
+## Financial Contributors
+
