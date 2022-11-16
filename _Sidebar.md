@@ -21,8 +21,8 @@
 
 ***
 
-### Credit Page
-- Contribution Program 
+### Contribution
+- Credits
   - Contributors
   - Testers
   - Donators
