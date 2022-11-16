@@ -19,9 +19,9 @@ Rewards given out for merging PR to improve Stereum's codebase
 <br>
 <br>
 
-## Tester (Test Code; improve QoL by raising issues; add suggestions; etc. ) 
+## Tester
 
-Rewards given out for writing issues (QoL / general improvements) & raising awarness to bugs. 
+Rewards given out for writing issues (QoL / general improvements / adding feature suggestions) & raising awareness to bugs. 
 
 <br>
 
