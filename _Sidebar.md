@@ -20,3 +20,6 @@
 - [Plug-In Settings](https://github.com/stereum-dev/ethereum-node/wiki/Plug-In-Settings)
 
 ***
+
+### Credit Page
+- Contribution Program - [BETA] Tester Set - 2022 - Tier Distribution - Coming End of December 2022
