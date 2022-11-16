@@ -23,4 +23,6 @@
 
 ### Credit Page
 - Contribution Program 
-   - [BETA Tester Set - 2022 - Tier Distribution]
+  - Contributors
+  - Testers
+  - Donators
