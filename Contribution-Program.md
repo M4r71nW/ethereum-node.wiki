@@ -1,3 +1,5 @@
+CURRENTLY WORK IN PROGRESS | PREPARATIONS ARE BEING DONE
+
 Because it isn't taken-for-granted by us that you spend your time / resources making Stereum the best it can be, we want to give back to you. 
 
 We hope to build this out and let the users contributing the most have a stronger voice in the future roadmap (& depending on the trajectory of the project) by handing out rewards using this retroactively. We love that more and more people try Stereum out, and we hope to encourage you to raise your voice, especially if you contributed to Stereum already & even if you aren't a coder - a userbase is the heart of a software. 
