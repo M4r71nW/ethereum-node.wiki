@@ -4,28 +4,29 @@ We hope to build this out and let the users contributing the most have a stronge
 
 ## REWARDS 
 some ideas we would like to look into for the future: 
--) Earn new GitPOAP Ranks every year | for Contributions (Technical / Tester) 
--) Discord Roles | based on Rank 
--) Snapshot Voting on future Features | weighted by Rank
+-) Earn new GitPOAP Ranks every year | Technical / Tester
+-) Earn on a place in the Stereum Credits | Technical / Tester / Translation / Financial 
+-) Discord Roles | Technical / Tester | based on GitPOAP Rank
+-) Snapshot Voting on future Features | Technical / Tester | weighted by GitPOAP Rank
 
 
 <br>
 <br>
 
-### Contributors 
+### Technical Contributors 
 ---
 > Rewards given out for merging PR to improve Stereum's codebase
 
 #### Contributor List 
 
 ##### 2021 - Contribution Program - Contributor | FOUNDING YEAR
-TIER: X | Token ID | 121 <br>
+TIER: 0 | Token ID | 121 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701912-763ac556-37f9-43e8-9cfb-743f31e08718.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2021 <br>
 <br>
 
 ##### 2022 - Contribution Program - Contributor 
-TIER: X | Token ID | 122 <br>
+TIER: 0 | Token ID | 122 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701907-862f31b2-dc4d-44ea-ba45-7d7c43f2a4a6.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2022 <br>
 <br>
@@ -99,14 +100,89 @@ Github Account | Issues Created | Tier Ranking
 
 ### Translators 
 ------
+
+This is available with the Full Release of 2.0.0 - Rewards are given out for completing a translation of Stereum in the respective language. 
+For some languages we offer additional translation bounties of 100 DAU, that can be collected by completing a translation of Stereum on [Crowdin](https://crowdin.com/project/stereum) & claim the bounty by writing to: translate@stereum.net  
+
 #### Translator List
-English 
+
+##### GERMAN
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "German"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+
+##### FRENCH
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "French"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+
+##### SPANISH
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Spanish"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+##### PORTUGUESE 
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Portuguese"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+##### JAPANESE
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Japanese"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+##### CHINESE
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Chinese"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+
+##### RUSSIAN
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Russian"  <br>
+- [ ] 100 DAI paid out
+<br>
+
+
+##### FARSI
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Farsi"  <br>
+<br>
+
+##### MONGOLIAN
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Serbian (Latin)"  <br>
+<br>
+
+##### SERBIAN (LATIN)
+TIER: 0 | Token ID | <br>
+<img src="" width="250" height="250" />
+Earn Condition: Helped translate "STEREUM" into "Serbian (Latin)"  <br>
+<br>
 
 <br>
 <br>
 
 ### Financial Contributors
 ------
+
 #### Financial Contributor List
 
 <br>
