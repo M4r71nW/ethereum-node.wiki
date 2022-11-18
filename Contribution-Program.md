@@ -16,17 +16,17 @@ some ideas we would like to look into for the future:
 <br>
 <br>
 
-## Contributors 
-
+### Contributors 
+---
 > Rewards given out for merging PR to improve Stereum's codebase
 
-### Contributor List 
+#### Contributor List 
 
-#### Contributors
-
-##### Time Gated - Contribution GitPOAPs 
+##### Time Gated - Contribution GitPOAPs
 ------
+
 earned by making a single PR in the respective year. 
+
 2021 | Token ID | 121 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701912-763ac556-37f9-43e8-9cfb-743f31e08718.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2021 <br>
@@ -35,15 +35,15 @@ Earn Condition: 1 PR merged in 2021 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701907-862f31b2-dc4d-44ea-ba45-7d7c43f2a4a6.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2022 <br>
 
-
 <br>
 <br>
 
-#### Tester List
+### Testers
+----
 
 Rewards given out for writing issues (QoL / general improvements / adding feature suggestions) & raising awareness to bugs. 
 
-<br>
+#### Tester List
 
 ##### 🪲 2022 - Contribution Program - [BETA] Tester Set  
 ------
@@ -83,7 +83,7 @@ This the first time we are trying this out ahead and don't apply it retroactivel
 Important is: Your conversation has have lead to a posted issues or an issues that is directly identifiable. The template is optional but we highly encourage it.  For the future only user created issues will be counted. So you will see an official number (collected with the Github API) as well as a changed number in brackets
 
 
-####- Distribution 
+###### Distribution 
 
 Github Account | Issues Created | Tier Ranking
 ---|---|---
@@ -92,14 +92,17 @@ Github Account | Issues Created | Tier Ranking
 <br>
 <br>
 
-## Translators 
-
+### Translators 
+------
+#### Translator List
 English 
 
 <br>
 <br>
 
-## Financial Contributors
+### Financial Contributors
+------
+#### Financial Contributor List
 
 <br>
 <br>
