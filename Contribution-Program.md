@@ -22,18 +22,18 @@ some ideas we would like to look into for the future:
 
 #### Contributor List 
 
-##### Time Gated - Contribution GitPOAPs
-------
-
-earned by making a single PR in the respective year. 
-
-2021 | Token ID | 121 <br>
+##### 2021 - Contribution Program - Contributor | FOUNDING YEAR
+TIER: X | Token ID | 121 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701912-763ac556-37f9-43e8-9cfb-743f31e08718.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2021 <br>
 
-2022 | Token ID | 122 <br>
+##### 2022 - Contribution Program - Contributor 
+TIER: X | Token ID | 122 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701907-862f31b2-dc4d-44ea-ba45-7d7c43f2a4a6.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2022 <br>
+
+###### Distribution 
+automated with GitPOAP 
 
 <br>
 <br>
