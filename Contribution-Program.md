@@ -4,6 +4,7 @@ We hope to build this out and let the users contributing the most have a stronge
 
 ## REWARDS 
 some ideas we would like to look into for the future: <br>
+
 -) Earn new GitPOAP Ranks every year | Technical / Tester <br>
 -) Earn on a place in the Stereum Credits | Technical / Tester / Translation / Financial <br>
 -) Discord Roles | Technical / Tester | based on GitPOAP Rank <br>
