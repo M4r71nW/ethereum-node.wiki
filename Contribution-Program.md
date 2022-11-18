@@ -1,0 +1,105 @@
+# Contribution Program 
+
+<br>
+
+Because it isn't taken-for-granted by us that you spend your time / resources making Stereum the best it can be, we want to give back to you. 
+
+We hope to build this out and let the users contributing the most have a stronger voice in the future roadmap (& depending on the trajectory of the project) by handing out rewards using this retroactively. We love that more and more people try Stereum out, and we hope to encourage you to raise your voice, especially if you contributed to Stereum already & even if you aren't a coder - a userbase is the heart of a software. 
+
+## REWARDS 
+some ideas we would like to look into for the future: 
+-) Earn new GitPOAP Ranks every year | for Contributions (Technical / Tester) 
+-) Discord Roles | based on Rank 
+-) Snapshot Voting on future Features | weighted by Rank
+
+
+<br>
+<br>
+
+## Contributors 
+
+> Rewards given out for merging PR to improve Stereum's codebase
+
+### Contributor List 
+
+#### Contributors
+
+##### Time Gated - Contribution GitPOAPs 
+------
+earned by making a single PR in the respective year. 
+2021 | Token ID | 121 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202701912-763ac556-37f9-43e8-9cfb-743f31e08718.png" width="250" height="250" />
+Earn Condition: 1 PR merged in 2021 <br>
+
+2022 | Token ID | 122 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202701907-862f31b2-dc4d-44ea-ba45-7d7c43f2a4a6.png" width="250" height="250" />
+Earn Condition: 1 PR merged in 2022 <br>
+
+
+<br>
+<br>
+
+#### Tester List
+
+Rewards given out for writing issues (QoL / general improvements / adding feature suggestions) & raising awareness to bugs. 
+
+<br>
+
+##### 🪲 2022 - Contribution Program - [BETA] Tester Set  
+------
+
+TIER 1 | Token ID | 657 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202700267-22c5e2ce-64a9-4c82-baee-6c21125f7625.png" width="250" height="250" />
+Earn Condition: 1 Issue created in 2022 <br>
+
+TIER 2 | Token ID | 656 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202700533-c08ad338-42e7-411a-b03e-c0c2e320a7eb.png" width="250" height="250" />
+Earn Condition: 10 Issue created in 2022 <br>
+
+TIER 3 | Token ID | 658 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202700807-38f07ccf-1f29-492e-a8ca-185d6daa6e01.png" width="250" height="250" />
+Earn Condition: 25 Issue created in 2022 <br>
+
+TIER 4 | Token ID | 655 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202700853-9716d55c-e221-407d-aac4-7a1bd39fd42e.png" width="250" height="250" />
+Earn Condition: 50 Issue created in 2022 <br>
+
+TIER 5 | Token ID | 654 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202700900-87f1f829-16b9-4523-abf5-76720d7c6cb0.png" width="250" height="250" />
+Earn Condition: 99 Issue created in 2022 <br>
+
+TIER 6 | Token ID | 660 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202700960-cc9450cd-133f-4af8-8029-a2330ae433be.png" width="250" height="250" />
+Earn Condition: 100 Issue created in 2022 <br>
+
+TIER 7 | Token ID | 659 <br>
+<img src="https://user-images.githubusercontent.com/82385103/202701036-e5109c24-dfb3-49ff-a600-b654a2eb1e92.png" width="250" height="250" />
+Earn Condition: 250 Issue created in 2022  <br>
+
+
+###### Notes
+This the first time we are trying this out ahead and don't apply it retroactively. For our Beta test 2022 we also apply this retroactively and grant them manually. I think there is a way to automate this working with labels however I would like to stay in confines of the gitpoap protocol.
+  
+Important is: Your conversation has have lead to a posted issues or an issues that is directly identifiable. The template is optional but we highly encourage it.  For the future only user created issues will be counted. So you will see an official number (collected with the Github API) as well as a changed number in brackets
+
+
+####- Distribution 
+
+Github Account | Issues Created | Tier Ranking
+---|---|---
+|||
+
+<br>
+<br>
+
+## Translators 
+
+English 
+
+<br>
+<br>
+
+## Financial Contributors
+
+<br>
+<br>
