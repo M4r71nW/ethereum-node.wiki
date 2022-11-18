@@ -21,13 +21,13 @@ some ideas we would like to look into for the future: <br>
 #### Contributor List 
 
 ##### 2021 - Contribution Program - Contributor | FOUNDING YEAR
-TIER: 0 | Token ID | 121 <br>
+TIER: 1 | Token ID | 121 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701912-763ac556-37f9-43e8-9cfb-743f31e08718.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2021 <br>
 <br>
 
 ##### 2022 - Contribution Program - Contributor 
-TIER: 0 | Token ID | 122 <br>
+TIER: 1 | Token ID | 122 <br>
 <img src="https://user-images.githubusercontent.com/82385103/202701907-862f31b2-dc4d-44ea-ba45-7d7c43f2a4a6.png" width="250" height="250" />
 Earn Condition: 1 PR merged in 2022 <br>
 <br>
@@ -116,7 +116,7 @@ Earn Condition: Helped translate "STEREUM" into "German"  <br>
 
 
 ##### FRENCH
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "French"  <br>
 - [ ] 100 DAI paid out
@@ -124,28 +124,28 @@ Earn Condition: Helped translate "STEREUM" into "French"  <br>
 
 
 ##### SPANISH
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Spanish"  <br>
 - [ ] 100 DAI paid out
 <br>
 
 ##### PORTUGUESE 
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Portuguese"  <br>
 - [ ] 100 DAI paid out
 <br>
 
 ##### JAPANESE
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Japanese"  <br>
 - [ ] 100 DAI paid out
 <br>
 
 ##### CHINESE
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Chinese"  <br>
 - [ ] 100 DAI paid out
@@ -153,7 +153,7 @@ Earn Condition: Helped translate "STEREUM" into "Chinese"  <br>
 
 
 ##### RUSSIAN
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Russian"  <br>
 - [ ] 100 DAI paid out
@@ -161,19 +161,19 @@ Earn Condition: Helped translate "STEREUM" into "Russian"  <br>
 
 
 ##### FARSI
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Farsi"  <br>
 <br>
 
 ##### MONGOLIAN
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Serbian (Latin)"  <br>
 <br>
 
 ##### SERBIAN (LATIN)
-TIER: 0 | Token ID | <br>
+TIER: 1 | Token ID | <br>
 <img src="" width="250" height="250" />
 Earn Condition: Helped translate "STEREUM" into "Serbian (Latin)"  <br>
 <br>
