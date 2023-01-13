@@ -96,20 +96,20 @@ Important is: Your conversation has have lead to a posted issues or an issues th
 
 Github Account | Issues Created | Tier Ranking
 ---|---|---
-stefa2k | 189 | |
-daGscheid | 90 | | 
-NeoPlays | 17 | | 
-maxbehzadi82 | 8 | | 
-SasaRis | 4 | |
-daveRolo | 2 | | 
-gbayasgalan | 2 | |
-pepawel | 1 | | 
-CosmiCloud | 1 | | 
-adv0r | 1 | | 
-domioiRL | 1 | | 
-JamesCarneley | 1 | | 
-letol | 1 | |
-mabasian | 1 | | 
+stefa2k | 189 |Tier 6 |
+daGscheid | 90 |Tier 4 | 
+NeoPlays | 17 |Tier 2 | 
+maxbehzadi82 | 8 |Tier 1 | 
+SasaRis | 4 |Tier 1 |
+daveRolo | 2 |Tier 1 | 
+gbayasgalan | 2 |Tier 1 |
+pepawel | 1 |Tier 1 | 
+CosmiCloud | 1 | Tier 1| 
+adv0r | 1 | Tier 1| 
+domioiRL | 1 |Tier 1 | 
+JamesCarneley | 1 | Tier 1| 
+letol | 1 | Tier 1 |
+mabasian | 1 | Tier 1 | 
 
 
 <br>
