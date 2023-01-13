@@ -88,8 +88,6 @@ Earn Condition: 250 Issue created in 2022  <br>
 
 ###### Notes
 This the first time we are trying this out ahead and don't apply it retroactively. For our Beta test 2022 we also apply this retroactively and grant them manually. I think there is a way to automate this working with labels however I would like to stay in confines of the gitpoap protocol.
-  
-Important is: Your conversation has have lead to a posted issues or an issues that is directly identifiable. The template is optional but we highly encourage it.  For the future only user created issues will be counted. So you will see an official number (collected with the Github API) as well as a changed number in brackets
 
 
 ###### Distribution 
