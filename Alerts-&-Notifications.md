@@ -1,0 +1,59 @@
+_Reference_
+
+ Staking Page  | ![image](https://user-images.githubusercontent.com/82385103/213937915-ee78d1e8-835b-47be-997e-3f32a5709189.png) |  Node Page  | ![image](https://user-images.githubusercontent.com/82385103/213937943-d4ec5a39-535f-4aed-8a6c-64333ff708fc.png)
+--- | --- | --- | --- 
+
+## Alerts 
+<br>
+
+🟡 YELLOW | for things to keep in mind / reminders / security notes
+
+🟠 ORANGE | for things to take care of immediately preferable / or in the near future
+
+🔴 RED | Alert / something about the node is probably not working because of this or in connection with it.
+
+<br>
+
+## Notifications
+<br>
+
+🟢 GREEN | Positive Notifications 
+
+<br>
+
+----
+
+## List of Notifications **(non final)**
+
+ Color | Extra Text | "Name" |  Value Displayed | Icon | Condition | Click
+--- | --- | --- | --- | --- | --- | ---
+🟢 | AVAILABLE | NODE UPDATE  | "Version Number" | <img src="https://user-images.githubusercontent.com/82385103/213938127-fe035269-c285-4476-9250-cad95927ea1e.png" width = "50" height = "50"/>| Stereum Node Update available | OPENS UPDATE MODEL
+🟢 | AVAILABLE | ["SERIVCE/CLIENT NAME"] UPDATE | "Version Number" | SERVICE DEPENDING (o.o) "Circle Icons" - Services / Clients | Service/Client Update available | OPENS UPDATE MODEL
+🟡 | ATTENTION | STORAGE GETTING LOW | "Current Free Storage" | <img src="https://user-images.githubusercontent.com/82385103/213938578-726c9442-c4a0-4009-8b37-2593729d5381.png" width="50" height="50"/>| Condition: less than 200 GB  | OPENS CONTROL PAGE
+🟠 | WARNING | STORAGE LOW | "Current Free Storage" | <img src="https://user-images.githubusercontent.com/82385103/213938578-726c9442-c4a0-4009-8b37-2593729d5381.png" width="50" height="50"/>| Condition: less than 150 GB  | OPENS CONTROL PAGE
+🔴 | CRITICAL WARNING | STORAGE VERY LOW | "Current Free Storage" | <img src="https://user-images.githubusercontent.com/82385103/213938578-726c9442-c4a0-4009-8b37-2593729d5381.png" width="50" height="50"/>| Condition: less than 100 GB  | OPENS CONTROL PAGE
+🟡 | ATTENTION  | HIGH RAM USAGE | "Current RAM Percentage Used" | <img src="https://user-images.githubusercontent.com/82385103/213938914-1f0e19f3-a055-4370-b4a3-32f510a1da85.png" width="50" height="50"/>| Condition: more than 85% RAM in use  | OPENS CONTROL PAGE
+🟠 | WARNING | VERY HIGH RAM USAGE | "Current RAM Percentage Used" | <img src="https://user-images.githubusercontent.com/82385103/213938914-1f0e19f3-a055-4370-b4a3-32f510a1da85.png" width="50" height="50"/>| Condition: more than 95% RAM in use  | OPENS CONTROL PAGE
+🟡 | ATTENTION | RPC Point | STATUS: OPEN | <img src="https://user-images.githubusercontent.com/82385103/213939176-cd2c9f09-9c69-4a41-9df4-1e5d59b79a33.png" width="50" height="50"/>| Condition: RPC Endpoint Port Open  | OPENS CONTROL PAGE
+🔴 | CRITICAL WARNING | No Fee Recipient Set | "Name of Validator Client which is missing Block Fee Recipient" | VALIDATOR CLIENT DEPENDING (o.o) "Circle Icons" | Condition: Validator Key imported in Validator Client but no Fee Recipient Set  | OPENS VALIDATOR CLIENT SETTINGS IN QUESTION
+
+
+Ideas - 
+-------
+ 
+
+ Color | Extra Text | "Name" |  Value Displayed | Icon | Condition | Click
+--- | --- | --- | --- | --- | --- | ---
+🟢 | Congratulations | First Attestation | "Epoch Number" | <img src="https://user-images.githubusercontent.com/82385103/213939918-20621031-caef-4a5e-976d-9e1c7b3bb2ff.png" width="50" height="50"/> | Condition: First Attestation after New Setup   | 
+🔴 | Critical Warning | Attestation Missed | "Epoch Number" | <img src="https://user-images.githubusercontent.com/82385103/213939918-20621031-caef-4a5e-976d-9e1c7b3bb2ff.png" width="50" height="50"/>  | Condition: A key missed an attestation  |
+🟢 | Congratulations | Block Produced | "Epoch Number" | | Condition: Your node got to successfully produce a block   |
+🔴 | Critical Warning | Block Missed | "Epoch Number" | | Condition: A key missed an attestation  |
+🟢 | Congratulations | Start Sync Committee Duty | "Epoch Number" | | Condition: Became part of Sync Committee  | 
+🟢 | Count the rewards | End Sync Committee Duty | "Epoch Number" |  | Condition: Stopped being part of Sync Committee  | 
+🔴 | Critical Warning | Missed Sync Committee Duty | "Epoch Number" | 
+🔴 | Critical Warning | Task Failed | Click to Open | <img src="https://user-images.githubusercontent.com/82385103/213940091-84b9af98-30ac-4732-af5e-f4263fc70085.png" width="50" height="50"/>  | Condition:  When Task Manager Throws an Error with a subtask | Open Subtask 
+🔴 | Critical Warning | Synchronization Error | Click to Open | <img src="https://user-images.githubusercontent.com/82385103/202511351-db51916c-f035-4f8c-9b3a-efa7daaa7142.gif" width="50" height="50"/> | Condition: Whenever there is an error with synchronization (as specified for Synchronisation Widget) | Open Control Page
+
+
+
+
