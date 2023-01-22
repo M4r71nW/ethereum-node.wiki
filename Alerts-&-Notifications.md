@@ -45,14 +45,14 @@ Ideas -
  Color | Extra Text | "Name" |  Value Displayed | Icon | Condition | Click
 --- | --- | --- | --- | --- | --- | ---
 🟢 | Congratulations | First Attestation | "Epoch Number" | <img src="https://user-images.githubusercontent.com/82385103/213939918-20621031-caef-4a5e-976d-9e1c7b3bb2ff.png" width="50" height="50"/> | Condition: First Attestation after New Setup   | 
-🔴 | Critical Warning | Attestation Missed | "Epoch Number" | <img src="https://user-images.githubusercontent.com/82385103/213939918-20621031-caef-4a5e-976d-9e1c7b3bb2ff.png" width="50" height="50"/>  | Condition: A key missed an attestation  |
+🔴 | CRITICAL WARNING| Attestation Missed | "Epoch Number" | <img src="https://user-images.githubusercontent.com/82385103/213939918-20621031-caef-4a5e-976d-9e1c7b3bb2ff.png" width="50" height="50"/>  | Condition: A key missed an attestation  |
 🟢 | Congratulations | Block Produced | "Epoch Number" | | Condition: Your node got to successfully produce a block   |
-🔴 | Critical Warning | Block Missed | "Epoch Number" | | Condition: A key missed an attestation  |
+🔴 | CRITICAL WARNING | Block Missed | "Epoch Number" | | Condition: A key missed an attestation  |
 🟢 | Congratulations | Start Sync Committee Duty | "Epoch Number" | | Condition: Became part of Sync Committee  | 
 🟢 | Count the rewards | End Sync Committee Duty | "Epoch Number" |  | Condition: Stopped being part of Sync Committee  | 
-🔴 | Critical Warning | Missed Sync Committee Duty | "Epoch Number" | 
-🔴 | Critical Warning | Task Failed | Click to Open | <img src="https://user-images.githubusercontent.com/82385103/213940091-84b9af98-30ac-4732-af5e-f4263fc70085.png" width="50" height="50"/>  | Condition:  When Task Manager Throws an Error with a subtask | Open Subtask 
-🔴 | Critical Warning | Synchronization Error | Click to Open | <img src="https://user-images.githubusercontent.com/82385103/202511351-db51916c-f035-4f8c-9b3a-efa7daaa7142.gif" width="50" height="50"/> | Condition: Whenever there is an error with synchronization (as specified for Synchronisation Widget) | Open Control Page
+🔴 | CRITICAL WARNING | Missed Sync Committee Duty | "Epoch Number" | 
+🔴 | CRITICAL WARNING | Task Failed | Click to Open | <img src="https://user-images.githubusercontent.com/82385103/213940091-84b9af98-30ac-4732-af5e-f4263fc70085.png" width="50" height="50"/>  | Condition:  When Task Manager Throws an Error with a subtask | Open Subtask 
+🔴 | CRITICAL WARNING | Synchronization Error | Click to Open | <img src="https://user-images.githubusercontent.com/82385103/202511351-db51916c-f035-4f8c-9b3a-efa7daaa7142.gif" width="50" height="50"/> | Condition: Whenever there is an error with synchronization (as specified for Synchronisation Widget) | Open Control Page
 
 
 
