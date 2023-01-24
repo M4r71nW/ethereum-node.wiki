@@ -18,7 +18,7 @@
 
 ### In-Application Overview
 - [Plug-In Settings](https://github.com/stereum-dev/ethereum-node/wiki/Plug-In-Settings)
-- [Alerts & Notifications]()
+- [Alerts & Notifications](https://github.com/stereum-dev/ethereum-node/wiki/Alerts-&-Notifications)
 
 ***
 
