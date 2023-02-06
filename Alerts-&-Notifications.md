@@ -23,7 +23,7 @@ _Reference_
 
 ----
 
-## List of Notifications **(non final)**
+## List of Planned Notifications 
 
  Color | Extra Text | "Name" |  Value Displayed | Icon | Condition | Click
 --- | --- | --- | --- | --- | --- | ---
@@ -37,8 +37,24 @@ _Reference_
 🟡 | ATTENTION | RPC Point | STATUS: OPEN | <img src="https://user-images.githubusercontent.com/82385103/213939176-cd2c9f09-9c69-4a41-9df4-1e5d59b79a33.png" width="50" height="50"/>| Condition: RPC Endpoint Port Open  | OPENS CONTROL PAGE
 🔴 | CRITICAL WARNING | No Fee Recipient Set | "Name of Validator Client which is missing Block Fee Recipient" | VALIDATOR CLIENT DEPENDING (o.o) "Circle Icons" | Condition: Validator Key imported in Validator Client but no Fee Recipient Set  | OPENS VALIDATOR CLIENT SETTINGS IN QUESTION
 
+<br>
 
-Ideas - 
+## Default Mobile Notifications
+
+Color | ALERT | CONDITION 
+--- | --- | --- 
+🟡| STORAGE GETTING LOW! | Less than 200 GB available
+🟠| STORAGE LOW! | Less than 150 GB available
+🔴| STORAGE VERY LOW! |  Less than 100 GB available
+🟡| HIGH RAM USAGE | More than 85% RAM in use
+🟠| VERY HIGH RAM USAGE | More than 95% RAM in use 
+
+
+
+<br>
+<br>
+
+Proposed
 -------
  
 
