@@ -39,7 +39,7 @@ _Reference_
 
 <br>
 
-## Default Mobile Notifications
+## (Default) Mobile Notifications
 
 Color | ALERT | CONDITION 
 --- | --- | --- 
