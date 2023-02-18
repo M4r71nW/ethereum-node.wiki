@@ -93,4 +93,11 @@ CI - 06 | Custom Installation – Non-Supported Server OS – Testnet & SSV N
 
 ## STAKING PAGE
 
-## APPLICATION SETTINGS
+## STEREUM SETTINGS
+
+Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
+-- | -- | -- | -- | -- | -- | --
+SET - 01 | Language Change | Change the language that Stereum is in |1.) Click on the settings icon in the right top corner <br> 2.) Click on the language you are currently using <br> 3.) Click on the language you want to change to | Stereum is changed to the language you selected | 
+SET - 02 | Credit Page - Contributor Correctly Displayed | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Credits & click on "OPEN" <br> 3.) Make sure "DEVELOPERS" is selected as category on the top <br> | The GitHub Contributors having completed a PR are shown
+SET - 03 | Credit Page - Contributor Correctly Displayed | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Credits & click on "OPEN" <br> 3.) Change the category to "TESTERS" <br> | The GitHub Contributors who have completed an Issue are shown 
+SET - 04 | Credit Page - Financial Contribution | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Credits & click on "OPEN" <br> 3.) Click the "Financial Contributors" button 4.) Select any timeframe <br> 4.) | The financial contributors ETH addresses are shown, who have donated to our Gitcoin Grant during the selected TIMEFRAME
