@@ -9,8 +9,6 @@ This is a overview of the test scenarios:
 * NODE PAGE
 * EDIT NODE PAGE
 * EDIT NODE PAGE - PRE-SET SELECTION
-* EDIT NODE PAGE - CUSTOM INSTALLATION
-* EDIT NODE PAGE - ONE CLICK INSTALLATION
 * CONTROL PAGE
 * STAKING PAGE
 
@@ -78,7 +76,7 @@ CP - 02 | Data API Connection |  | |
 
 ## EDIT NODE PAGE - PRE-SET SELECTION
 
-## EDIT NODE PAGE - ONE CLICK INSTALLATION
+## EDIT NODE PAGE - CUSTOM INSTALLATION
 
 Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
 -- | -- | -- | -- | -- | -- | --
