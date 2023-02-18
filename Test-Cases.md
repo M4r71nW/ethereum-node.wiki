@@ -69,6 +69,10 @@ OCI – 06 | Welcome Page - Non-Supported OS - Testnet & SSV One Click Installat
 
 ## NODE PAGE
 
+Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
+-- | -- | -- | -- | -- | -- | --
+CP - 01| RPC Endpoint Connection | 1.) Go to the Control Page, by clicking on "CONTROL" <br> 2.) Click on "OFF" <br> 3.) Click on the execution client of the URL you want to copy <br> 4.) A message should pop up that you copied the URL <br> 5.) Check if the URL is working | Copy a functional RPC URL 
+CP - 02 | Data API Connection |  | |
 
 ## EDIT NODE PAGE
 
