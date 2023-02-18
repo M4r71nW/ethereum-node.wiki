@@ -99,3 +99,35 @@ SET - 01 | Language Change | Change the language that Stereum is in |1.) Click o
 SET - 02 | Credit Page - Contributor Correctly Displayed | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Credits & click on "OPEN" <br> 3.) Make sure "DEVELOPERS" is selected as category on the top <br> | The GitHub Contributors having completed a PR are shown
 SET - 03 | Credit Page - Contributor Correctly Displayed | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Credits & click on "OPEN" <br> 3.) Change the category to "TESTERS" <br> | The GitHub Contributors who have completed an Issue are shown 
 SET - 04 | Credit Page - Financial Contribution | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Credits & click on "OPEN" <br> 3.) Click the "Financial Contributors" button 4.) Select any timeframe <br> 4.) | The financial contributors ETH addresses are shown, who have donated to our Gitcoin Grant during the selected TIMEFRAME
+SET - 05 | Auto Updates | 1.) Click on the settings icon in the right top corner <br> 2.) Locate Stereum Auto Update & select "AUTO" in the drop down menu 3.) Wait for an Stereum / Service Update to be available | The Stereum Node / Service Update is applied unattended without any further input necessary
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
