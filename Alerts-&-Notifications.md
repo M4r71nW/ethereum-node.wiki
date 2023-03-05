@@ -44,6 +44,8 @@ _Reference_
 🟠 | MACHINE  | WARNING | VERY HIGH RAM USAGE | "Current RAM Percentage Used" | <img src="https://user-images.githubusercontent.com/82385103/213938914-1f0e19f3-a055-4370-b4a3-32f510a1da85.png" width="50" height="50"/>| Condition: more than 95% RAM in use  | OPENS CONTROL PAGE
 🟡 |  CLIENT / SERVICE | ATTENTION | RPC Point | STATUS: OPEN | <img src="https://user-images.githubusercontent.com/82385103/213939176-cd2c9f09-9c69-4a41-9df4-1e5d59b79a33.png" width="50" height="50"/>| Condition: RPC Endpoint Port Open  | OPENS CONTROL PAGE
 🔴 |  CLIENT / SERVICE | CRITICAL WARNING | No Fee Recipient Set | "Name of Validator Client which is missing Block Fee Recipient" | VALIDATOR CLIENT DEPENDING (o.o) "Circle Icons" | Condition: Validator Key imported in Validator Client but no Fee Recipient Set  | OPENS VALIDATOR CLIENT SETTINGS IN QUESTION
+🔴 |  VALIDATOR | CRITICAL WARNING | Legacy Withdrawal Address Used! | "Validator Pubic Key" | <img src="https://user-images.githubusercontent.com/82385103/213939918-20621031-caef-4a5e-976d-9e1c7b3bb2ff.png" width="50" height="50"/> | Condition:  Validator Key is using a legacy withdrawal credential (0x00) instead of  0x01 credentials | OPENS PAGE EXPLAINING THE CHANGES 
+
 
 <br>
 
