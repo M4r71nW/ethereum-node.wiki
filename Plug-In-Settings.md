@@ -6,10 +6,8 @@ CLIENT / SERVICE / CATEGORY | Setting | Options
 --- | --- | ---
 🍄 ALL | Docs  | Open Client / Service Documentation
 🍄 ALL | Expert Mode  | Open Client/Service Config Yaml
-EXECUTION CLIENTs | ReSync Client Blockchaindata | Genesis 
-CONSENSUS CLIENTs | ReSync Client Blockchaindata | Genesis / Checkpoint Sync
 VALIDATOR CLIENTs | Block Fee Recipient | Input [Ethereum Address]
-GETH | Prunning  | Initiate (Start) Prunning
+GETH | Prunning | Click Button
 NETHERMIND | Auto-Prunning | Enable / Disable
 NETHERMIND | Change RAM Usage Limit  |  4 / 8 / 16 / 32
 BESU | Auto-Prunning | Enable / Disable
