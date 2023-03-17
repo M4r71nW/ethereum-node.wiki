@@ -3,16 +3,22 @@ A "Test Case" is a set of actions executed to verify the functionality of a part
 The written out tests scenarios are designed to be extensive and therefore might seem overwhelming - just be aware that it is likely that you are able to do multiple at the same time! The scenarios are created & categorized according to their application pages. The simplest way to test, is just to first look through the list to get a feel how it is build up and organised (f.e. staking related stuff is more likely to be in similar numerical positions in all applicable categories - Testnet Staking usually on the 1# position).  
 
 
+## 1. LANGUAGE SELECTION
 
-## LOGIN 
+Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail
+LS-01 | Language Selection| Check response on selecting a language | 1) Delete the Config | -- | -- | --
+
+
+
+## 2. LOGIN 
 
 Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail
 -- | -- | -- | -- | -- | -- | --
 L-01 | Valid Login | Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path <br> 4) Click Login | The user successfully logs into their server, landing on the installation option page |   |  
 L-02 | Invalid Login | Check response on entering invalid IP, Username or Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | Stereum throws an error message, prompting the user to try again |   |  
 L-03 | Empty Login| Check response on login with empty login details. | 1) Click Login | Stereum throws an error message, prompting the user to try again |   |  
-L-04 | Valid Login into Existing Node | PRIOR NODE INSTALLED:  Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / define SSH Key path 4) Click Login | The user successfully logs into their server and prior installed Node, landing at the "Node page" |   |  
-L-05 | Invalid Login into Existing Node | PRIOR NODE INSTALLED:  Check response on entering invalid password / SSH Key | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path 4) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
+L-04 | Valid Login into Existing Node | PRIOR NODE INSTALLED:  Check response on entering valid IP, Username & Password | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / define SSH Key path <br>  4) Click Login | The user successfully logs into their server and prior installed Node, landing at the "Node page" |   |  
+L-05 | Invalid Login into Existing Node | PRIOR NODE INSTALLED:  Check response on entering invalid password / SSH Key | 1) Enter IP <br> 2) Enter username <br> 3) Enter password / SSH Key path <br>  4) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
 L-06 | SSH Key Login | Check response on using a valid IP, Username and SSH Key | 1) Set up SSH Key connection for server <br> 2) Press the SSH Key slider to change login mode from password based to SSH based <br> 3) Click the Key Location textbox and select your SSH key's path <br> 4) Click Login |  The user successfully logs into their server, landing on the installation option page |   |  
 L-07 | Invalid SSH Key Login |Check response on using an invalid SSH Key | 1) Press the SSH Key slider to change login mode from password-based to SSH-based <br> 2) Click the Key Location textbox and select an invalid SSH key's path <br> 3) Click Login | Stereum launcher throws an error message prompting the user to try again. |   |  
 L-08 | Save Valid Server Connection |Check response on saving a valid server connection (Servername, IP & Username) | 1) Define server name <br> 2) Enter IP <br>3) Enter username <br> 4) Click the "+" button | Stereum saves the user input and displays the saved server connection when selected by the user. |   |  
@@ -22,7 +28,7 @@ L-11 | Delete Server Connection | Check response on deleting a saved serve
 <br>
 <br>
 
-## WELCOME PAGE
+## 2. WELCOME PAGE (Installation Options)
 
 Test Case # |Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
 -- | -- | -- | -- | -- | -- | --
@@ -31,7 +37,7 @@ WP-02 | OS Support Check with Non-Supported OS | Check response of the "Oper
 <br>
 <br>
 
-## WELCOME PAGE - PRE-SET SELECTION 
+## 
 
 Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
 -- | -- | -- | -- | -- | -- | --
