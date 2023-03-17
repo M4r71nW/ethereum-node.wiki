@@ -5,7 +5,8 @@ The written out tests scenarios are designed to be extensive and therefore might
 
 ## 1. LANGUAGE SELECTION
 
-Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail
+Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail#
+-- | -- | -- | -- | -- | -- | --
 LS-01 | Language Selection| Check response on selecting a language | 1) Delete the Config | -- | -- | --
 
 
