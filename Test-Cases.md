@@ -29,7 +29,7 @@ L-11 | Delete Server Connection | Check response on deleting a saved serve
 <br>
 <br>
 
-## 2. WELCOME PAGE (Installation Options)
+## 3. WELCOME PAGE (Installation Options)
 
 Test Case # |Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass / Fail
 -- | -- | -- | -- | -- | -- | --
