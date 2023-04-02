@@ -1,9 +1,10 @@
-A "Test Case" is a set of actions executed to verify the functionality of a particular feature or of a software application. The test case includes specific variables or conditions, which can be used to compare expected and actual results to determine whether Stereum is functioning as per the requirements of the user. 
+The written out tests scenarios are designed to be extensive and therefore might seem overwhelming - just be aware that it is likely that you are able to do multiple at the same time! The scenarios are created & categorized according to their application pages. 
 
-The written out tests scenarios are designed to be extensive and therefore might seem overwhelming - just be aware that it is likely that you are able to do multiple at the same time! The scenarios are created & categorized according to their application pages. The simplest way to test, is just to first look through the list to get a feel how it is build up and organised (f.e. staking related stuff is more likely to be in similar numerical positions in all applicable categories - Testnet Staking usually on the 1# position).  
-
+The simplest way to test, is just to first look through the list to get a feel how it is build up and organised!
 
 ## 1. LANGUAGE SELECTION
+
+
 
 Test Case # | Test Case Name | Test Case Description | Test Steps | Expected Result | Actual Result | Pass/Fail#
 -- | -- | -- | -- | -- | -- | --
