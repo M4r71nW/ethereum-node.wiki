@@ -182,6 +182,17 @@ CI-01 | Change Datapath (Valid) | Check response on changing defined datapath to
 CI-02 | Change Datapath (Invalid) | Check response on changing defined datapath to an alternative datapath that is known to be invalid | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Define an invalid datapath for the Stereum Node installation<br>6) Click Install | Stereum throws an error, advicing the user to define a valid datapath
 CI-03 | Change Datapath (Empty) | Check response on changing the defined datapath to an empty datapath | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Leave datapath for the Stereum Node installation empty<br>6) Click Install | Stereum uses the default datapath
 
+<br>
+
+### Add a Client (Execution)
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+CI-EXC-01 | Add Geth Client (Valid) | Check response on adding Geth client to Stereum| --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Geth client <br> 4. Click Confirm <br> | Geth client is added to Stereum 
+CI-EXC-02 | Add Hyperledger Besu Client (Valid) | Check response on adding Hyperledger Besu client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Hyperledger Besu client <br> 4. Click Confirm <br> | Hyperledger Besu client is added to Stereum 
+CI-EXC-03 | Add Nethermind (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nethermind client <br> 4. Click Confirm <br> | Nethermind Client is added to Stereum 
+CI-EXC-04 | Add Erigon (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Erigon client <br> 4. Click Confirm <br> | Erigon client is added to Stereum 
+
 
 
 
