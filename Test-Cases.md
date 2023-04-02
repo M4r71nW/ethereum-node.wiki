@@ -91,6 +91,8 @@ Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Ste
 WP-01 | OS Support Check with Supported OS | Check response of the "Operating System" UI element on login into Stereum on a supported OS | Using SUPPORTED OS | 1) Prepare a fresh server with one of the supported OS<br>2) Log into server with Stereum<br>3) Check "Operating System" UI element | The "Operating System" UI element should show the name of the operating system as well as give positive feedback (green – thumbs up)
 WP-02 | OS Support Check with Non-Supported OS | Check response of the "Operating System" UI element on login into Stereum on a non-supported OS | Using NON-SUPPORTED OS | 1) Prepare a fresh server with one of the supported OS<br>2) Log into server with Stereum<br>3) Check "Operating System" UI element | The "Operating System" UI element should give the user feedback (red – thumbs down) to show them that their OS choice is not supported
 
+<br>
+<br>
 
 ## One Click Installation
 
@@ -143,7 +145,11 @@ OCI-goETH-03 | SSV Network - PreSet | Check response of choosing the "SSV Networ
 
 <br>
 
-
+Test Case # | Test Case Name | Test Case Description | Pre-Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+OCI-SEP-01 | Staking - PreSet - Installation | Check response of choosing the "Staking" pre-set for Sepolia Testnet | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose the One Click Installer Option as installation option<br>5) Choose Sepolia Testnet as Network & the Staking pre-set option<br>6) Check plugin list | The services listed by the UI & defined by the "Staking" preset are installed, restarted & the node clients start syncing on Sepolia testnet.
+OCI-SEP-02 | MEV Boost Staking - PreSet | Check response of choosing the "MEV Boosted Staking" pre-set for Sepolia Testnet | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose the One Click Installer Option as installation option<br>5) Choose Sepolia Testnet as Network & the MEV Boosted Staking pre-set option<br>6) Check plugin list | The services listed by the UI & defined by the "MEV Boosted Staking" preset are installed, restarted & the node clients start syncing on Sepolia testnet.
+OCI-SEP-03 | SSV Network - PreSet | Check response of choosing the "SSV Network" pre-set for Sepolia Testnet | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose the One Click Installer Option as installation option<br>5) Choose Sepolia Testnet as Network & the SSV Network pre-set option<br>6) Check plugin list | The services listed by the UI & defined by the "SSV Network" preset are installed, restarted & the node clients start syncing on Sepolia testnet.
 
 
 <br>
@@ -158,9 +164,23 @@ OCI-GNO-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set
 
 
 
+<br>
+<br>
+
+## Custom Installation
+
+<br>
+
+### Initial Setup 
+
+<br>
 
 
-
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+CI-01 | Change Datapath (Valid) | Check response on changing defined datapath to an alternative datapath that is known to be valid | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Define a valid datapath for the Stereum Node installation<br>6) Click Install | Stereum Node Components are installed under the defined datapath & the user is redirected to the Node Page
+CI-02 | Change Datapath (Invalid) | Check response on changing defined datapath to an alternative datapath that is known to be invalid | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Define an invalid datapath for the Stereum Node installation<br>6) Click Install | Stereum throws an error, advicing the user to define a valid datapath
+CI-03 | Change Datapath (Empty) | Check response on changing the defined datapath to an empty datapath | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Leave datapath for the Stereum Node installation empty<br>6) Click Install | Stereum uses the default datapath
 
 
 
