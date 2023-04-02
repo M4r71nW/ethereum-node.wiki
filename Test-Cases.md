@@ -5,6 +5,7 @@ The simplest way to test, is just to first look through the list to get a feel h
 
 # 1. Language Selection 
 
+<br>
 
 | Test Case # | Test Case Name | Test Case Description | Pre-Conditions | Test Steps | Expected Result |
 |-------------|----------------|----------------------|---------------|------------|-----------------|
@@ -38,6 +39,9 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 
 ### SSH Login 
+
+<br>
+
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 --- | --- | --- | --- | --- | --
 | L-SSH-01   | SSH Key Login (valid) | Check response on logging in using a valid SSH Key  | --- | 1) Set up SSH Key connection for server<br>2) Press the SSH Key slider to change login mode from password based to SSH based<br>3) Click the Key Location textbox and select your SSH key's path<br>4) Click Login | The user successfully logs into their server, landing on the Welcome/Installation Option page    | 
@@ -49,7 +53,9 @@ Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Ste
 <br>
 
 ### SSH Login with Password
+
 <br>
+
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 --- | --- | --- | --- | --- | --
 | L-SSH+PW-01 | SSH Key Login with Password (valid)  | --- | 1) Set up SSH Key with Password/Passphrase connection for server<br>2) Press the SSH Key slider to change login mode from password based to SSH based<br>3) Click the Key Location textbox and select your SSH key's path<br>4) Put the valid password for the SSH Key<br>5) Click Login | The user successfully logs into their server, landing on the Welcome/Installation Option page  |
@@ -61,7 +67,9 @@ Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Ste
 <br>
 
 ### Miscellaneous
+
 <br>
+
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 --- | --- | --- | --- | --- | ---
 L-MISC-01 | Save Server Connection | Check response on saving a valid server connection (Servername, IP & Username) | --- | 1) Define server name. 2) Enter IP. 3) Enter username. 4) Click the "+" button. | Stereum saves the user input and displays the saved server connection when selected by the user.
@@ -71,9 +79,13 @@ L-MISC-02 | Delete Server Connection | Check response on deleting a saved server
 <br>
 
 # 3. Login Page
+
 <br>
+
 ### OS Check
+
 <br>
+
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
 WP-01 | OS Support Check with Supported OS | Check response of the "Operating System" UI element on login into Stereum on a supported OS | Using SUPPORTED OS | 1) Prepare a fresh server with one of the supported OS<br>2) Log into server with Stereum<br>3) Check "Operating System" UI element | The "Operating System" UI element should show the name of the operating system as well as give positive feedback (green – thumbs up)
@@ -81,9 +93,13 @@ WP-02 | OS Support Check with Non-Supported OS | Check response of the "Operatin
 
 
 ## One Click Installation
+
 <br>
+
 ### General
+
 <br>
+
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
 OCI-01 | Change Execution Client | Check response on changing the Execution Client in the One Click Installation U.I. | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose One Click Installation as installation option<br>5) Choose any preset<br>6) Click Execution Client in the list & select an alternative<br>7) Complete the Installation | The alternatively selected Execution client is displayed in the UI & installed on the server.
