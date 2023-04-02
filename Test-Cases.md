@@ -112,18 +112,49 @@ OCI-07 | Checkpoint Sync (Valid) | Check response on using Checkpoint Sync to sy
 OCI-08 | Checkpoint Sync with Invalid Checkpoint | Check response on using Checkpoint Sync to sync a newly installed Node with an invalid checkpoint | A fresh server is prepared | 1. Open Stereum. <br> 2. Log into your server. <br> 3. Choose One Click Installation as the installation option. <br>4. Define an invalid Checkpoint in the One Click Installation Sync Modal.<br> 5. Complete the installation. | The services listed by the UI & defined by the used preset are installed, the Consensus Client used Checkpoint Sync and couldn't sync after starting up.
 OCI-09 | Checkpoint Sync with Empty Checkpoint | Check response on using Checkpoint Sync to sync a newly installed Node without defining a checkpoint | A fresh server is prepared | 1. Open Stereum. <br> 2. Log into your server. <br> 3. Choose One Click Installation as the installation option. <br> 4. Leave Checkpoint in the One Click Installation Sync Modal empty. <br> 5. Complete the installation. | The services listed by the UI & defined by the used preset are installed, the Consensus Client used Checkpoint Sync and couldn't sync after starting up.
 
+<br>
+
+### Ethereum Mainnet
+
+<br>
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+OCI-ETH-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set for Ethereum Mainnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Mainnet as Network & the Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "Staking" preset are installed, restarted & the node clients start syncing on Ethereum Mainnet.
+OCI-ETH-02 | MEV Boost Staking - PreSet | Check response of choosing the "MEV Boosted Staking" pre-set for Ethereum Mainnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Mainnet as Network & the MEV Boosted Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "MEV Boosted Staking" preset are installed, restarted & the node clients start syncing on Ethereum Mainnet.
+OCI-ETH-03 | SSV Network - PreSet | Check response of choosing the "SSV Network" pre-set for Ethereum Mainnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Mainnet as Network & SSV Network pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "SSV Network" preset are installed, restarted & the node clients start syncing on Ethereum Mainnet.
+
+<br>
+
+### Goerli Testnet
+
+<br>
+
+Test Case # | Test Case Name | Test Case Description | Pre-Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+OCI-goETH-01 | Staking - PreSet - Installation | Check response of choosing the "Staking" pre-set for Goerli Testnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Testnet as Network & the Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "Staking" preset are installed, restarted & the node clients start syncing on Goerli testnet.
+OCI-goETH-02 | MEV Boost Staking - PreSet | Check response of choosing the "MEV Boosted Staking" pre-set for Goerli Testnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Testnet as Network & the MEV Boosted Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "MEV Boosted Staking" preset are installed, restarted & the node clients start syncing on Goerli testnet.
+OCI-goETH-03 | SSV Network - PreSet | Check response of choosing the "SSV Network" pre-set for Goerli Testnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Testnet as Network & SSV Network pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "SSV Network" preset are installed, restarted & the node clients start syncing on Goerli testnet.
+
+
+<br>
+
+### Sepolia Testnet
+
+<br>
 
 
 
 
+<br>
 
+### Gnosis (Mainnet)
 
+<br>
 
-
-
-
-
-
+Test Case # | Test Case Name | Test Case Description | Pre-Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+OCI-GNO-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set for Gnosis Mainnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Gnosis Mainnet as Network & the Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "Staking" preset are installed, restarted & the node clients start syncing on Gnosis Mainnet.
 
 
 
