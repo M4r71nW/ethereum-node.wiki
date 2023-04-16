@@ -78,11 +78,11 @@ L-MISC-02 | Delete Server Connection | Check response on deleting a saved server
 <br>
 <br>
 
-# 3. Login Page
+# 3. Installation Options 
 
 <br>
 
-### OS Check
+### Welcome Page - OS Check
 
 <br>
 
@@ -171,10 +171,12 @@ OCI-GNO-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set
 
 <br>
 
-### Initial Setup 
+ 
 
 <br>
 
+
+### Initial Setup
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -182,9 +184,10 @@ CI-01 | Change Datapath (Valid) | Check response on changing defined datapath to
 CI-02 | Change Datapath (Invalid) | Check response on changing defined datapath to an alternative datapath that is known to be invalid | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Define an invalid datapath for the Stereum Node installation<br>6) Click Install | Stereum throws an error, advicing the user to define a valid datapath
 CI-03 | Change Datapath (Empty) | Check response on changing the defined datapath to an empty datapath | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose Custom Installation as installation option<br>5) Leave datapath for the Stereum Node installation empty<br>6) Click Install | Stereum uses the default datapath
 
+
 <br>
 
-### Add a Client (Execution)
+### Add a Client (Execution Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -194,6 +197,16 @@ CI-EXC-03 | Add Nethermind (Valid) | Check response on adding Nethermind client 
 CI-EXC-04 | Add Erigon (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Erigon client <br> 4. Click Confirm <br> | Erigon client is added to Stereum 
 
 
+
+### Add a Client (Consensus Client)
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+CI-CSC-01 | Add Prysm Client (Valid) | Check response on adding Geth client to Stereum| --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Prysm client <br> 4. Click Confirm <br> | Prysm client is added to Stereum 
+CI-CSC-02 | Add Lighthouse Client (Valid) | Check response on adding Lighthouse client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lighthouse client <br> 4. Click Confirm <br> |Lighthouse client is added to Stereum 
+CI-CSC-03 | Add Teku (Valid) | Check response on adding Teku client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Teku client <br> 4. Click Confirm <br> | Teku Client is added to Stereum 
+CI-CSC-04 | Add Nimbus (Valid) | Check response on adding Nimbus client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nimbus client <br> 4. Click Confirm <br> | Nimbus client is added to Stereum 
+CI-CSC-05 | Add Lodestar (Valid) | Check response on adding Lodestar client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lodestar client <br> 4. Click Confirm <br> | Lodestar client is added to Stereum 
 
 
 
