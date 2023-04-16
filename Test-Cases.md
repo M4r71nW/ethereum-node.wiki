@@ -246,4 +246,7 @@ CI-MISC-06 | Remove Prometheus (Valid) | Check response on removing Prometheus f
 CI-MISC-07 | Add Stereum Node Monitor (Valid) | Check response on adding Stereum Node Monitor to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Stereum Node Monitor <br> 4. Click Confirm <br> | Stereum Node Monitor is added to Stereum
 CI-MISC-08 | Remove Stereum Node Monitor (Valid) | Check response on removing Stereum Node Monitor from Stereum | Stereum Node Monitor is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Stereum Node Monitor <br> 4. Click Confirm <br> | Stereum Node Monitor is removed from Stereum
 
+<br>
 
+
+# 4) Node Page
