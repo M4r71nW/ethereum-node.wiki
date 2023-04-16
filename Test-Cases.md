@@ -187,29 +187,63 @@ CI-03 | Change Datapath (Empty) | Check response on changing the defined datapat
 
 <br>
 
-### Add a Client (Execution Client)
+### Add / Remove a Client (Execution Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
 CI-EXC-01 | Add Geth Client (Valid) | Check response on adding Geth client to Stereum| --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Geth client <br> 4. Click Confirm <br> | Geth client is added to Stereum 
-CI-EXC-02 | Add Hyperledger Besu Client (Valid) | Check response on adding Hyperledger Besu client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Hyperledger Besu client <br> 4. Click Confirm <br> | Hyperledger Besu client is added to Stereum 
-CI-EXC-03 | Add Nethermind (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nethermind client <br> 4. Click Confirm <br> | Nethermind Client is added to Stereum 
-CI-EXC-04 | Add Erigon (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Erigon client <br> 4. Click Confirm <br> | Erigon client is added to Stereum 
+CI-EXC-02 | Remove Geth Client (Valid) | Check response on removing Geth client from Stereum | Geth client added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Geth client <br> 4. Click Confirm <br> | Geth client is removed from Stereum
+CI-EXC-03 | Add Hyperledger Besu Client (Valid) | Check response on adding Hyperledger Besu client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Hyperledger Besu client <br> 4. Click Confirm <br> | Hyperledger Besu client is added to Stereum 
+CI-EXC-04 | Remove Hyperledger Besu Client (Valid) | Check response on removing Hyperledger Besu client from Stereum | Hyperledger Besu client added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Hyperledger Besu client <br> 4. Click Confirm <br> | Hyperledger Besu client is removed from Stereum
+CI-EXC-05 | Add Nethermind Client (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nethermind client <br> 4. Click Confirm <br> | Nethermind Client is added to Stereum 
+CI-EXC-06 | Remove Nethermind Client (Valid) | Check response on removing Nethermind client from Stereum | Nethermind client added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Nethermind client <br> 4. Click Confirm <br> | Nethermind client is removed from Stereum
+CI-EXC-07 | Add Erigon Client (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Erigon client <br> 4. Click Confirm <br> | Erigon client is added to Stereum 
+CI-EXC-08 | Remove Erigon Client | Check response on removing Erigon client from Stereum | Erigon client added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Erigon client <br> 4. Click Confirm <br> | Erigon client is removed from Stereum
 
 
 
-### Add a Client (Consensus Client)
+### Add / Remove a Client (Consensus Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
 CI-CSC-01 | Add Prysm Client (Valid) | Check response on adding Geth client to Stereum| --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Prysm client <br> 4. Click Confirm <br> | Prysm client is added to Stereum 
-CI-CSC-02 | Add Lighthouse Client (Valid) | Check response on adding Lighthouse client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lighthouse client <br> 4. Click Confirm <br> |Lighthouse client is added to Stereum 
-CI-CSC-03 | Add Teku (Valid) | Check response on adding Teku client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Teku client <br> 4. Click Confirm <br> | Teku Client is added to Stereum 
-CI-CSC-04 | Add Nimbus (Valid) | Check response on adding Nimbus client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nimbus client <br> 4. Click Confirm <br> | Nimbus client is added to Stereum 
-CI-CSC-05 | Add Lodestar (Valid) | Check response on adding Lodestar client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lodestar client <br> 4. Click Confirm <br> | Lodestar client is added to Stereum 
+CI-CSC-02 | Remove Prysm Client (Valid) | Check response on removing Prysm client from Stereum | Prysm client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Prysm client <br> 4. Click Confirm <br> | Prysm client is removed from Stereum
+CI-CSC-03 | Add Lighthouse Client (Valid) | Check response on adding Lighthouse client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lighthouse client <br> 4. Click Confirm <br> |Lighthouse client is added to Stereum 
+CI-CSC-04 | Remove Lighthouse Client (Valid) | Check response on removing Lighthouse client from Stereum | Lighthouse client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Lighthouse client <br> 4. Click Confirm <br> | Lighthouse client is removed from Stereum
+CI-CSC-05 | Add Teku (Valid) | Check response on adding Teku client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Teku client <br> 4. Click Confirm <br> | Teku Client is added to Stereum 
+CI-CSC-06 | Remove Teku (Valid) | Check response on removing Teku client from Stereum | Teku client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Teku client <br> 4. Click Confirm <br> | Teku client is removed from Stereum
+CI-CSC-07 | Add Nimbus (Valid) | Check response on adding Nimbus client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nimbus client <br> 4. Click Confirm <br> | Nimbus client is added to Stereum 
+CI-CSC-08 | Remove Nimbus (Valid) | Check response on removing Nimbus client from Stereum | Nimbus client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Nimbus client <br> 4. Click Confirm <br> | Nimbus client is removed from Stereum
+CI-CSC-09 | Add Lodestar (Valid) | Check response on adding Lodestar client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lodestar client <br> 4. Click Confirm <br> | Lodestar client is added to Stereum 
+CI-CSC-10 | Remove Lodestar (Valid) | Check response on removing Lodestar client from Stereum | Lodestar client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Lodestar client <br> 4. Click Confirm <br> | Lodestar client is removed from Stereum
+
+### Add / Remove a Client (Validator Client)
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+CI-VC-01 | Add Prysm Validator Client (Valid) | Check response on adding Prysm validator client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Prysm validator client <br> 4. Click Confirm <br> | Prysm validator client is added to Stereum
+CI-VCR-02 | Remove Prysm Validator Client (Valid) | Check response on removing Prysm validator client from Stereum | Prysm validator client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Prysm validator client <br> 4. Click Confirm <br> | Prysm validator client is removed from Stereum
+CI-VC-03 | Add Lighthouse Validator Client (Valid) | Check response on adding Lighthouse validator client to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lighthouse validator client <br> 4. Click Confirm <br> | Lighthouse validator client is added to Stereum
+CI-VCR-04 | Remove Lighthouse Validator Client (Valid) | Check response on removing Lighthouse validator client from Stereum | Lighthouse validator client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Lighthouse validator client <br> 4. Click Confirm <br> | Lighthouse validator client is removed from Stereum
+CI-VC-05 | Add Teku Validator Client (Valid) | Check response on adding Teku validator client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Teku validator client <br> 4. Click Confirm <br> | Teku validator client is added to Stereum
+CI-VCR-06 | Remove Teku Validator Client (Valid) | Check response on removing Teku validator client from Stereum | Teku validator client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Teku validator client <br> 4. Click Confirm <br> | Teku validator client is removed from Stereum
+CI-VC-07 | Add Nimbus Validator Client (Valid) | Check response on adding Nimbus validator client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Nimbus validator client <br> 4. Click Confirm <br> | Nimbus validator client is added to Stereum
+CI-VCR-08 | Remove Nimbus Validator Client (Valid) | Check response on removing Nimbus validator client from Stereum | Nimbus validator client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Nimbus validator client <br> 4. Click Confirm <br> | Nimbus validator client is removed from Stereum
+CI-VC-09 | Add Lodestar Validator Client (Valid) | Check response on adding Lodestar validator client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lodestar validator client <br> 4. Click Confirm <br> | Lodestar validator client is added to Stereum
+CI-VCR-10 | Remove Lodestar Validator Client (Valid) | Check response on removing Lodestar validator client from Stereum | Lodestar validator client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Lodestar validator client <br> 4. Click Confirm <br> | Lodestar validator client is removed from Stereum
 
 
+### Add / Remove a Service
 
-
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+CI-MISC-01 | Add MEV Boost (Valid) | Check response on adding MEV Boost to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add MEV Boost <br> 4. Click Confirm <br> | MEV Boost is added to Stereum
+CI-MISC-02 | Remove MEV Boost (Valid) | Check response on removing MEV Boost from Stereum | MEV Boost is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove MEV Boost <br> 4. Click Confirm <br> | MEV Boost is removed from Stereum
+CI-MISC-03 | Add Grafana (Valid) | Check response on adding Grafana to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Grafana <br> 4. Click Confirm <br> | Grafana is added to Stereum
+CI-MISC-04 | Remove Grafana (Valid) | Check response on removing Grafana from Stereum | Grafana is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Grafana <br> 4. Click Confirm <br> | Grafana is removed from Stereum
+CI-MISC-05 | Add Prometheus (Valid) | Check response on adding Prometheus to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Prometheus <br> 4. Click Confirm <br> | Prometheus is added to Stereum
+CI-MISC-06 | Remove Prometheus (Valid) | Check response on removing Prometheus from Stereum | Prometheus is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Prometheus <br> 4. Click Confirm <br> | Prometheus is removed from Stereum
+CI-MISC-07 | Add Stereum Node Monitor (Valid) | Check response on adding Stereum Node Monitor to Stereum | --- | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Stereum Node Monitor <br> 4. Click Confirm <br> | Stereum Node Monitor is added to Stereum
+CI-MISC-08 | Remove Stereum Node Monitor (Valid) | Check response on removing Stereum Node Monitor from Stereum | Stereum Node Monitor is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Stereum Node Monitor <br> 4. Click Confirm <br> | Stereum Node Monitor is removed from Stereum
 
 
