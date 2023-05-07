@@ -171,10 +171,6 @@ OCI-GNO-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set
 
 <br>
 
- 
-
-<br>
-
 
 ### Initial Setup
 
@@ -200,7 +196,7 @@ CI-EXC-06 | Remove Nethermind Client (Valid) | Check response on removing Nether
 CI-EXC-07 | Add Erigon Client (Valid) | Check response on adding Nethermind client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Erigon client <br> 4. Click Confirm <br> | Erigon client is added to Stereum 
 CI-EXC-08 | Remove Erigon Client | Check response on removing Erigon client from Stereum | Erigon client added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Erigon client <br> 4. Click Confirm <br> | Erigon client is removed from Stereum
 
-
+<br>
 
 ### Add / Remove a Client (Consensus Client)
 
@@ -217,6 +213,8 @@ CI-CSC-08 | Remove Nimbus (Valid) | Check response on removing Nimbus client fro
 CI-CSC-09 | Add Lodestar (Valid) | Check response on adding Lodestar client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lodestar client <br> 4. Click Confirm <br> | Lodestar client is added to Stereum 
 CI-CSC-10 | Remove Lodestar (Valid) | Check response on removing Lodestar client from Stereum | Lodestar client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Lodestar client <br> 4. Click Confirm <br> | Lodestar client is removed from Stereum
 
+<br>
+
 ### Add / Remove a Client (Validator Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
@@ -232,6 +230,7 @@ CI-VCR-08 | Remove Nimbus Validator Client (Valid) | Check response on removing 
 CI-VC-09 | Add Lodestar Validator Client (Valid) | Check response on adding Lodestar validator client to Stereum | Custom Installation completed | 1. Open Stereum <br> 2. Install with Custom Installation <br> 3. Go to Edit Node Page <br> 3. Add Lodestar validator client <br> 4. Click Confirm <br> | Lodestar validator client is added to Stereum
 CI-VCR-10 | Remove Lodestar Validator Client (Valid) | Check response on removing Lodestar validator client from Stereum | Lodestar validator client is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Lodestar validator client <br> 4. Click Confirm <br> | Lodestar validator client is removed from Stereum
 
+<br>
 
 ### Add / Remove a Service
 
@@ -247,7 +246,7 @@ CI-MISC-07 | Add Stereum Node Monitor (Valid) | Check response on adding Stereum
 CI-MISC-08 | Remove Stereum Node Monitor (Valid) | Check response on removing Stereum Node Monitor from Stereum | Stereum Node Monitor is added to Stereum | 1. Open Stereum <br> 2. Go to Edit Node Page <br> 3. Remove Stereum Node Monitor <br> 4. Click Confirm <br> | Stereum Node Monitor is removed from Stereum
 
 <br>
-
+<br>
 
 # 4) Node Page
 
@@ -264,3 +263,81 @@ NP-06 | Consensus Client - Resync - Checkpoint Sync | Check response of resyncin
 NP-07 | Client / Service - Documentation | Check response of accessing a Client / Services documentation via the associated Client's / Services button. | --- | "1) Open the Node Page<br>2) Locate the Client's/Service's associated "Documentation" button.<br>3) Click the "Documentation" button" | The documentation of the Client/Service in question is opened in the default browser
 NP-08 | Client / Service - Open Logs | Check response of accessing the Logs via the Client/Service associated button | --- | "1) Open the Node Page<br>2) Locate the Client's/Service's associated "Open Logs" button.<br>3) Click the "Open Logs" button" | The Logs of the Client / Service in question is opened
 
+<br>
+
+### Server Information
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+NP-I-01 | Server IP displayed | Check if the IP displayed on the Node page is the correct IP. | --- | 1) Open the Node Page<br>2) Open a CLI<br>3) Log into your server via CLI<br>4) Use the command "hostname -i" to see<br>5) Compare the IP address in terminal with IP address displayed on the GUI | The server IP displayed on the Node Page is identical to the server IP stated in the Terminal
+NP-I-02 | Server Name displayed | Check if the Server Name displayed on the Node page is the correct Server name. | --- | 1) Open the Node Page<br>2) Open a CLI<br>3) Log into your server via CLI<br>4) Compare the Server name displayed in the Terminal ([user]@[servername]) with the server name displayed on the GUI | The server name displayed on the Node Page is identical to the server name stated in the Terminal
+NP-I-03 | Network Config displayed | Check if the Network displayed on the Node page is the Network Config Installed. | --- | 1) Open the Node Page<br>2) Open the Settings of an Execution or Consensus Client<br>3) Open the Expert Mode and locate the line (network: xxx)<br>4) Compare the Network displayed on the Node Page with the one stated in the Expert Mode | The Network displayed on the Node Page is identical to the Network stated in the Expert Mode
+
+<br>
+
+### Node Commands
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+NP-NC-01 | Turn Node On / Off - Simple | Check response of "Turn Node On/Off" Button on the Node Page | All Clients installed are turned on or off. | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Turn Node On/Off" button | All clients are turned off/on
+NP-NC-02 | Turn Node On / Off - Extended | Check response of "Turn Node On/Off" Button on the Node Page | Some Clients installed are turned on, others are turned  off. | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Turn Node On/Off" button | If there was at least one client turned one, all clients will be turned off
+NP-NC-03 | Restart...(Client/Service) | Check response of "Restart..." Button & process on the Node Page | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Restart..." button 4) Select any client/service  from the selection prompt | The selected Client / Service gets turned off & then turned on again.
+NP-NC-04 | Start / Stop...(Client/Service) | Check response of "Start/Stop ..." Button & process on the Node Page | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Start/Stop..." button 4) Select any client/service  from the selection prompt | The selected client switches from being turned on to being turned off (or vice versa).
+NP-NC-05 | Open Logs of Client | Check response of "Log" Button & process on the Node Page | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Log..." button 4) Select any client/service from the selection prompt | The logs of the selected client are opened
+NP-NC-05a | Switch between Logs of Client | Check response of switching the Client/Service Logs via Button | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Log..." button 4) Select any client/service from the selection prompt 5) Click the button located on the left side to enter the logs of a different Client/Service | The Log Page switches to the Log Page of the selected Client/Service
+NP-NC-06a | Execution Client - Resync - Genesis | Check response of resyncing a Execution Client via the Client associated button using "Genesis" as sync source | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Resync..." button 4) Select any Execution Client from the selection prompt 5) Choose "Genesis" as synchronization source | The Execution Client deletes its chain data and starts synchronizing from "Genesis"
+NP-NC-06b | Consensus Client - Resync - Gensis | Check response of resyncing a Consensus Client via the Client associated button using "Genesis" as sync source | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Resync..." button 4) Select any Consensus Client from the selection prompt 5) Choose "Genesis" as synchronization source | The Consensus Client deletes its chain data and starts synchronizing from "Genesis"
+NP-NC-06c | Consensus Client - Resync - Checkpoint Sync | Check response of resyncing a Consensus Client via the Client associated button using "Checkpoint Sync" as sync source | --- | 1) Open the Node Page 2) Locate the commands on the Left. 3) Click the  "Resync..." button 4) Select any Execution Client from the selection prompt 5) Choose "Checkpoint Sync" as synchronization source | The Consensus Client deletes its chain data and starts synchronizing from a "Checkpoint"
+
+<br>
+
+### Alerts & Notifications
+
+Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
+-- | -- | -- | -- | -- | --
+NP-A&N-01 | Available Disk Space - Alert | Check response of the Storage Size Alert when Alert Conditions are met | Remaining Storage Size is less than 200 GB | 1) Open the Node Page 2) Locate the Alerts & Notifications on the right 3) Trigger the coniditions | The Storage Size Alert is shown
+NP-A&N-01a | Available Disk Space - Alert - Navigation | Check response of the Storage Size Alert when Alert Conditions are met & clicked | Remaining Storage Size is less than 200 GB | 1) Open the Node Page 2) Locate the Alerts & Notifications on the right 3) Trigger the coniditions 4) Click the "Available Disk Space" - Alert | When clicking the alert the user is thrown to the Node Page
+NP-A&N-02 | CPU Usage - Alert | Check response of the CPU Usage Alert when Alert Conditions are met | CPU Usage is higher than 95% | 1) Open the Node Page 2) Locate the Alerts & Notifications on the right 3) Trigger the coniditions | The CPU Usage Alert is shown
+NP-A&N-02a | CPU Usage - Alert - Navigation | Check response of the CPU Usage Alert when Alert Conditions are met & clicked | CPU Usage is higher than 95% | 1) Open the Node Page 2) Locate the Alerts & Notifications on the right 3) Trigger the coniditions 4) Click the "CPU Usage" - Alert | When clicking the CPU Usage alert the user is thrown to the Node Page
+NP-A&N-03 | RAM Usage - Alert | Check response of the RAM Usage Alert when Alert Conditions are met | RAM Usage is higher than 95% | 1) Open the Node Page 2) Locate the Alerts & Notifications on the right 3) Trigger the coniditions | The RAM Usage Alert is shown
+NP-A&N-03a | RAM Usage - Alert - Navigation | Check response of the RAM Usage Alert when Alert Conditions are met & clicked | RAM Usage is higher than 95% | 1) Open the Node Page 2) Locate the Alerts & Notifications on the right 3) Trigger the coniditions 4) Click the "RAM Usage" - Alert | When clicking the RAM Usage alert the user is thrown to the Node Page
+
+<br>
+
+
+### Tutorials 
+
+
+
+<br>
+
+## Edit Node
+
+### Add a Client
+
+
+<br>
+
+### Remove a Client
+
+
+<br>
+
+### Modify Client Connections
+
+
+<br>
+
+### Network Change
+
+| Test Case # | Test Case Name                                    | Test Case Description                                             | Pre Conditions                                                | Test Steps                                                                                                                                                                                                                                                                        | Expected Result                                                                                                                |
+|-------------|---------------------------------------------------|-----------------------------------------------------------------|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| NS-01       | Valid Change Ethereum Mainnet to Goerli Testnet    | Change the network of the node from Ethereum Mainnet to Goerli Testnet | You have to be logged into a node and the initial setup has to be done. | 1.) Click on "TO EDIT NODE"<br>2.) Click on the arrow (to the right) on the current network<br>3.) Click on "GOERLI TESTNET"<br>4.) Click on "CONFIRM"<br>5.) Click on "BACK TO NODE"<br>6.) Wait for the node to restart the services (check that in the task manager, every task should be green)<br>7.) Check on the control page if the clients started syncing again<br>8.) Check if the name of the network is switched to "TESTNET" on the node page | The network of the node is switched from Ethereum Mainnet to Goerli Testnet. The Node is syncing or synced again.            |
+| NS-02       | Valid Change Goerli Testnet to Ethereum Mainnet    | Change the network of the node from Goerli Testnet to Ethereum Mainnet | You have to be logged into a node and the initial setup has to be done. | 1.) Click on "TO EDIT NODE"<br>2.) Click on the arrow (to the right) on the current network<br>3.) Click on "ETHEREUM MAINNET"<br>4.) Click on "CONFIRM"<br>5.) Click on "BACK TO NODE"<br>6.) Wait for the node to restart the services (check that in the task manager, every task should be green)<br>7.) Check on the control page if the clients started syncing again<br>8.) Check if the name of the network is switched to "MAINNET" on the node page | The network of the node is switched from Goerli Testnet to Ethereum Mainnet. The Node is syncing or synced again.            |
+| NS-03       | Valid Change Ethereum Mainnet to Sepolia Testnet  | Change the network of the node from Ethereum Mainnet to Sepolia Testnet | You have to be logged into a node and the initial setup has to be done. | 1.) Click on "TO EDIT NODE"<br>2.) Click on the arrow (to the right) on the current network<br>3.) Click on "SEPOLIA TESTNET"<br>4.) Click on "CONFIRM"<br>5.) Click on "BACK TO NODE"<br>6.) Wait for the node to restart the services (check that in the task manager, every task should be green)<br>7.) Check on the control page if the clients started syncing again<br>8.) Check if the name of the network is switched to "TESTNET" on the node page | The network of the node is switched from Ethereum Mainnet to Sepolia Testnet. The Node is syncing or synced again.           |
+NS-04       | Valid Change Sepolia Testnet to Ethereum Mainnet  | Change the network of the node from Sepolia Testnet to Ethereum Mainnet | You have to be logged into a node and the initial setup has to be done. | 1.) Click on "TO EDIT NODE"<br>2.) Click on the arrow (to the right) on the current network<br>3.) Click on "SEPOLIA TESTNET"<br>4.) Click on "CONFIRM"<br>5.) Click on "BACK TO NODE"<br>6.) Wait for the node to restart the services (check that in the task manager, every task should be green)<br>7.) Check on the control page if the clients started syncing again<br>8.) Check if the name of the network is switched to "MAINNET" on the node page | The network of the node is switched from Sepolia Testnet to Ethereum Mainnet. The Node is syncing or synced again.              |
+| NS-05       | Valid Change Goerli Testnet to Sepolia Testnet    | Change the network of the node from Goerli Testnet to Sepolia Testnet | You have to be logged into a node and the initial setup has to be done. | 1.) Click on "TO EDIT NODE"<br>2.) Click on the arrow (to the right) on the current network<br>3.) Click on "SEPOLIA TESTNET"<br>4.) Click on "CONFIRM"<br>5.) Click on "BACK TO NODE"<br>6.) Wait for the node to restart the services (check that in the task manager, every task should be green)<br>7.) Check on the control page if the clients started syncing again<br>8.) Check if the name of the network is switched to "TESTNET" on the node page | The network of the node is switched from Goerli Testnet to Sepolia Testnet. The Node is syncing or synced again.            |
+| NS-06       | Valid Change Sepolia Testnet to Goerli Testnet    | Change the network of the node from Sepolia Testnet to Goerli Testnet | You have to be logged into a node and the initial setup has to be done. | 1.) Click on "TO EDIT NODE"<br>2.) Click on the arrow (to the right) on the current network<br>3.) Click on "GOERLI TESTNET"<br>4.) Click on "CONFIRM"<br>5.) Click on "BACK TO NODE"<br>6.) Wait for the node to restart the services (check that in the task manager, every task should be green)<br>7.) Check on the control page if the clients started syncing again<br>8.) Check if the name of the network is switched to "MAINNET" on the node page | The network of the node is switched from Sepolia Testnet to Goerli Testnet. The Node is syncing or synced again.              |
+
+
+<br>
