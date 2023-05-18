@@ -195,10 +195,3 @@ Earn Condition: Helped translate "STEREUM" into "Serbian (Latin)"  <br>
 <br>
 <br>
 
-### Financial Contributors
-------
-
-#### Financial Contributor List
-
-<br>
-<br>
