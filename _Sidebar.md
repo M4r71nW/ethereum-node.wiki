@@ -21,9 +21,3 @@
 - [Alerts & Notifications](https://github.com/stereum-dev/ethereum-node/wiki/Alerts-&-Notifications)
 
 ***
-
-### Contribution Program 
-- [Credits](https://github.com/stereum-dev/ethereum-node/wiki/Contribution-Program)
-  - [Contributors](https://github.com/stereum-dev/ethereum-node/wiki/Contribution-Program#contributors)
-  - [Testers](https://github.com/stereum-dev/ethereum-node/wiki/Contribution-Program#testers)
-  - [Translators](https://github.com/stereum-dev/ethereum-node/wiki/Contribution-Program#translators)
