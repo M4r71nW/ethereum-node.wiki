@@ -7,7 +7,6 @@ CLIENT / SERVICE / CATEGORY | Setting | Options
 🍄 ALL | Docs  | Open Client / Service Documentation
 🍄 ALL | Expert Mode  | Open Client/Service Config Yaml
 VALIDATOR CLIENTs | Block Fee Recipient | Input [Ethereum Address]
-GETH | Auto-Prunning | Enable / Disable (currently iniates offline pruning, auto prunning will be enabled with changes - https://geth.ethereum.org/docs/fundamentals/pruning
 NETHERMIND | Auto-Prunning | Enable / Disable
 NETHERMIND | Change RAM Usage Limit  |  4 / 8 / 16 / 32
 BESU | Auto-Prunning | Enable / Disable
