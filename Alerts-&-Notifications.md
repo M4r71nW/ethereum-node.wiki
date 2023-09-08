@@ -31,7 +31,7 @@ _Reference_
 
 ----
 
-## List of Planned Notifications 
+## List of Current Alert Notification
 
  Color | Category | Extra Text | "Name" |  Value Displayed | Icon | Condition | Click
 --- | --- | --- | --- | --- | --- | --- | ---
@@ -52,11 +52,10 @@ _Reference_
 
 Color | ALERT | CONDITION 
 --- | --- | --- 
-🟡| STORAGE GETTING LOW! | Less than 200 GB available
-🟠| STORAGE LOW! | Less than 150 GB available
+🟡| STORAGE LOW! | Less than 200 GB available
 🔴| STORAGE VERY LOW! |  Less than 100 GB available
 🟡| HIGH RAM USAGE | More than 85% RAM in use
-🟠| VERY HIGH RAM USAGE | More than 95% RAM in use 
+🔴| VERY HIGH RAM USAGE | More than 95% RAM in use 
 
 
 
