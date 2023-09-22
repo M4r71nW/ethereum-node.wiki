@@ -1,4 +1,6 @@
-![GitHub Repo Card](https://user-images.githubusercontent.com/82385103/175174071-cb01d83e-bf74-4d88-b897-31f00f9daf39.png)
+
+![GitHub_Social_Banner](https://github.com/stereum-dev/ethereum-node/assets/82385103/641c91df-c7f9-4f42-aef4-557cc4c5aec9)
+
 
 
 ### 🍄 Welcome to the Stereum 2.0 wiki! 🍄
