@@ -12,7 +12,7 @@ The recommended way of creating a new Draft Release is with git. A commit Messag
 7. Artifacts will be uploaded to the draft Release
 
 ```
-git commit -m "New Release [DRAFT]"
+git commit -m "New draft Release with artifacts [DRAFT]"
 git push
 ```
 
@@ -43,8 +43,9 @@ When a release is stable we can mark it as pre-release or public-release, both v
 As soon as the Release is published the upload after a build will break because the Release is closed. The build will also break if no new Draft Release is created. So the best is to make the following tasks right after releasing
 
 1. Increment Version in package.json
-2. Use git to create a new draft release
+2. Use git to create a new empty draft release
 
-
-
-## What happens when the Release
+```
+git commit -m "New empty draft Release [NOCI][DRAFT]"
+git push
+```
