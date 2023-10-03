@@ -11,8 +11,10 @@ The recommended way of creating a new Draft Release is with git. A commit Messag
 6. Draft Release with Version (from package.json) will be created
 7. Artifacts will be uploaded to the draft Release
 
-`git commit -m "New Release [DRAFT]"`
-`git push`
+```
+git commit -m "New Release [DRAFT]"
+git push
+```
 
 ## Build
 A Push always does the following steps
@@ -28,8 +30,10 @@ To omit the build step in push just add the tag [NOCI] in the commit message
 
 This of course also works with a Draft release created via github-ui - as long as the name matches with the version. 
 
-`git commit -m "i dont want to trigger a new build [NOCI]"`
-`git push`
+```
+git commit -m "i dont want to trigger a new build [NOCI]"
+git push
+```
 
 ## Publishing a Release
 When a release is stable we can mark it as pre-release or public-release, both via github-ui. In both cases the release will become public visible. When releasing its necessary to create a new (final) tag. This can easily be done in the github-ui. Also the releasenotes have to be written (and at least the technical part of it can be generated using the "Generate Release Notes" button in the gui). 
