@@ -7,7 +7,7 @@
   - [Ansible Roles](https://github.com/stereum-dev/ethereum-node/wiki/Stereum-Ansible-Roles)
   - [SSH](https://github.com/stereum-dev/ethereum-node/wiki/SSH) 
   - [Unattended Updates](https://github.com/stereum-dev/ethereum-node/wiki/Unattended-Updates)
-
+- [Release Management](https://github.com/stereum-dev/ethereum-node/wiki/Release-Management)
 ***
 
 ### Tests
