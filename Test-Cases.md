@@ -3,7 +3,7 @@ The written out tests scenarios are designed to be extensive and therefore might
 The simplest way to test, is just to first look through the list to get a feel how it is build up and organised!
 
 
-# 1. Language Selection 
+### 1. Language Selection 
 
 <br>
 
@@ -16,9 +16,9 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 <br>
 
-# 2. Login Page
+### 2. Login Page
 
-### Login with Password
+##### Login with Password
 | Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result |
 | --- | --- | --- | --- | --- | --- |
 | L-01 | Login (Valid) | Check response on entering valid IP, Username & Password | --- | 1) Enter IP <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | The user successfully logs into their server, landing on the Welcome/Installation Option page |
@@ -29,7 +29,7 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 <br>
 
-### Ports
+##### Ports
 | Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result |
 | --- | --- | --- | --- | --- | --- |
 | L-PORT-01 | Default Port | Check response on login into a Stereum Node using the default port (22) | --- | 1) Enter IP & leave port empty <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | Stereum throws an error message, prompting the user to try again |
@@ -38,7 +38,7 @@ The simplest way to test, is just to first look through the list to get a feel h
 <br>
 <br>
 
-### SSH Login 
+##### SSH Login 
 
 <br>
 
@@ -50,9 +50,8 @@ Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Ste
 | L-SSH-04   | SSH Key Login (Empty) | Check response on logging in with no SSH Key selected | ---  | 1) Press the SSH Key slider to change login mode from password-based to SSH-based<br>2) Leave Key Location textbox empty<br>3) Click Login | Stereum launcher throws an error message prompting the user to try again.                                        |
 
 <br>
-<br>
 
-### SSH Login with Password
+##### SSH Login with Password
 
 <br>
 
@@ -64,9 +63,8 @@ Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Ste
 | L-SSH+PW-04 | SSH Key Login with Password (Empty)  | --- | 1) Set up SSH Key with Password/Passphrase connection for server<br>2) Press the SSH Key slider to change login mode from password
 
 <br>
-<br>
 
-### Miscellaneous
+##### Miscellaneous
 
 <br>
 
@@ -78,11 +76,11 @@ L-MISC-02 | Delete Server Connection | Check response on deleting a saved server
 <br>
 <br>
 
-# 3. Installation Options 
+### 3. Installation Options 
 
 <br>
 
-### Welcome Page - OS Check
+#### Welcome Page - OS Check
 
 <br>
 
@@ -94,11 +92,11 @@ WP-02 | OS Support Check with Non-Supported OS | Check response of the "Operatin
 <br>
 <br>
 
-## One Click Installation
+#### One Click Installation
 
 <br>
 
-### General
+##### General
 
 <br>
 
@@ -116,7 +114,7 @@ OCI-09 | Checkpoint Sync with Empty Checkpoint | Check response on using Checkpo
 
 <br>
 
-### Ethereum Mainnet
+##### Ethereum Mainnet
 
 <br>
 
@@ -128,7 +126,11 @@ OCI-ETH-03 | SSV Network - PreSet | Check response of choosing the "SSV Network"
 
 <br>
 
-### Goerli Testnet
+##### Holesky Testnet
+
+<br>
+
+##### Goerli Testnet
 
 <br>
 
@@ -141,7 +143,7 @@ OCI-goETH-03 | SSV Network - PreSet | Check response of choosing the "SSV Networ
 
 <br>
 
-### Sepolia Testnet
+##### Sepolia Testnet
 
 <br>
 
@@ -154,7 +156,7 @@ OCI-SEP-03 | SSV Network - PreSet | Check response of choosing the "SSV Network"
 
 <br>
 
-### Gnosis (Mainnet)
+##### Gnosis (Mainnet)
 
 <br>
 
@@ -167,12 +169,12 @@ OCI-GNO-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set
 <br>
 <br>
 
-## Custom Installation
+#### Custom Installation
 
 <br>
 
 
-### Initial Setup
+##### Initial Setup
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -183,7 +185,7 @@ CI-03 | Change Datapath (Empty) | Check response on changing the defined datapat
 
 <br>
 
-### Add / Remove a Client (Execution Client)
+##### Add / Remove a Client (Execution Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -198,7 +200,7 @@ CI-EXC-08 | Remove Erigon Client | Check response on removing Erigon client from
 
 <br>
 
-### Add / Remove a Client (Consensus Client)
+##### Add / Remove a Client (Consensus Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -215,7 +217,7 @@ CI-CSC-10 | Remove Lodestar (Valid) | Check response on removing Lodestar client
 
 <br>
 
-### Add / Remove a Client (Validator Client)
+##### Add / Remove a Client (Validator Client)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -232,7 +234,7 @@ CI-VCR-10 | Remove Lodestar Validator Client (Valid) | Check response on removin
 
 <br>
 
-### Add / Remove a Service
+##### Add / Remove a Service
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -248,9 +250,9 @@ CI-MISC-08 | Remove Stereum Node Monitor (Valid) | Check response on removing St
 <br>
 <br>
 
-# 4) Node Page
+### 4) Node Page
 
-### Installed Clients / Services (Node Core)
+#### Installed Clients / Services (Node Core)
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 ------------|----------------|----------------------|----------------|------------|-----------------
@@ -265,7 +267,7 @@ NP-08 | Client / Service - Open Logs | Check response of accessing the Logs via 
 
 <br>
 
-### Server Information
+##### Server Information
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -275,7 +277,7 @@ NP-I-03 | Network Config displayed | Check if the Network displayed on the Node 
 
 <br>
 
-### Node Commands
+##### Node Commands
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -291,7 +293,7 @@ NP-NC-06c | Consensus Client - Resync - Checkpoint Sync | Check response of resy
 
 <br>
 
-### Alerts & Notifications
+##### Alerts & Notifications
 
 Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result
 -- | -- | -- | -- | -- | --
@@ -305,30 +307,30 @@ NP-A&N-03a | RAM Usage - Alert - Navigation | Check response of the RAM Usage Al
 <br>
 
 
-### Tutorials 
+##### Tutorials 
 
 
 
 <br>
 
-## Edit Node
+### Edit Node
 
-### Add a Client
-
-
-<br>
-
-### Remove a Client
+#### Add a Client
 
 
 <br>
 
-### Modify Client Connections
+#### Remove a Client
 
 
 <br>
 
-### Network Change
+#### Modify Client Connections
+
+
+<br>
+
+#### Network Change
 
 | Test Case # | Test Case Name                                    | Test Case Description                                             | Pre Conditions                                                | Test Steps                                                                                                                                                                                                                                                                        | Expected Result                                                                                                                |
 |-------------|---------------------------------------------------|-----------------------------------------------------------------|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
