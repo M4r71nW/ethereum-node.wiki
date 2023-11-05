@@ -27,7 +27,6 @@ The simplest way to test, is just to first look through the list to get a feel h
 | L-04 | Login (Empty) | Check response on login with empty login details | --- | 1) Click Login | Stereum throws an error message, prompting the user to try again |
 
 <br>
-<br>
 
 ##### Ports
 | Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result |
@@ -35,7 +34,6 @@ The simplest way to test, is just to first look through the list to get a feel h
 | L-PORT-01 | Default Port | Check response on login into a Stereum Node using the default port (22) | --- | 1) Enter IP & leave port empty <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | Stereum throws an error message, prompting the user to try again |
 | L-PORT-02 | Non Default Port | Check response on login into a Stereum Node using a non-default port | Stereum set up utilizing different port | 1) Enter IP & leave port empty <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | Stereum throws an error message, prompting the user to try again |
 
-<br>
 <br>
 
 ##### SSH Login 
@@ -140,7 +138,6 @@ OCI-goETH-01 | Staking - PreSet - Installation | Check response of choosing the 
 OCI-goETH-02 | MEV Boost Staking - PreSet | Check response of choosing the "MEV Boosted Staking" pre-set for Goerli Testnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Testnet as Network & the MEV Boosted Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "MEV Boosted Staking" preset are installed, restarted & the node clients start syncing on Goerli testnet.
 OCI-goETH-03 | SSV Network - PreSet | Check response of choosing the "SSV Network" pre-set for Goerli Testnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Testnet as Network & SSV Network pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "SSV Network" preset are installed, restarted & the node clients start syncing on Goerli testnet.
 
-
 <br>
 
 ##### Sepolia Testnet
@@ -153,7 +150,6 @@ OCI-SEP-01 | Staking - PreSet - Installation | Check response of choosing the "S
 OCI-SEP-02 | MEV Boost Staking - PreSet | Check response of choosing the "MEV Boosted Staking" pre-set for Sepolia Testnet | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose the One Click Installer Option as installation option<br>5) Choose Sepolia Testnet as Network & the MEV Boosted Staking pre-set option<br>6) Check plugin list | The services listed by the UI & defined by the "MEV Boosted Staking" preset are installed, restarted & the node clients start syncing on Sepolia testnet.
 OCI-SEP-03 | SSV Network - PreSet | Check response of choosing the "SSV Network" pre-set for Sepolia Testnet | --- | 1) Prepare a fresh server<br>2) Open Stereum<br>3) Log into your server<br>4) Choose the One Click Installer Option as installation option<br>5) Choose Sepolia Testnet as Network & the SSV Network pre-set option<br>6) Check plugin list | The services listed by the UI & defined by the "SSV Network" preset are installed, restarted & the node clients start syncing on Sepolia testnet.
 
-
 <br>
 
 ##### Gnosis (Mainnet)
@@ -164,15 +160,12 @@ Test Case # | Test Case Name | Test Case Description | Pre-Conditions | Test Ste
 -- | -- | -- | -- | -- | --
 OCI-GNO-01 | Staking - PreSet | Check response of choosing the "Staking" pre-set for Gnosis Mainnet | --- | 1) Prepare a fresh server <br> 2) Open Stereum <br> 3) Log into your server <br> 4) Choose the One Click Installer Option as installation option. <br> 5) Choose Gnosis Mainnet as Network & the Staking pre-set option <br> 6) Check plugin list | The services listed by the UI & defined by the "Staking" preset are installed, restarted & the node clients start syncing on Gnosis Mainnet.
 
-
-
 <br>
 <br>
 
 #### Custom Installation
 
 <br>
-
 
 ##### Initial Setup
 
@@ -312,25 +305,26 @@ NP-A&N-03a | RAM Usage - Alert - Navigation | Check response of the RAM Usage Al
 
 
 <br>
+<br>
 
-### Edit Node
+#### Edit Node
 
-#### Add a Client
+##### Add a Client
 
 
 <br>
 
-#### Remove a Client
+##### Remove a Client
 
 
 <br>
 
-#### Modify Client Connections
+##### Modify Client Connections
 
 
 <br>
 
-#### Network Change
+##### Network Change
 
 | Test Case # | Test Case Name                                    | Test Case Description                                             | Pre Conditions                                                | Test Steps                                                                                                                                                                                                                                                                        | Expected Result                                                                                                                |
 |-------------|---------------------------------------------------|-----------------------------------------------------------------|--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
