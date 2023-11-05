@@ -5,24 +5,28 @@ The simplest way to test, is just to first look through the list to get a feel h
 
 ### 1. Language Selection 
 
-<br>
+![image](https://github.com/stereum-dev/ethereum-node/assets/82385103/ea285cc1-ca25-489e-83f1-be80d9d419d6)
+
+
 
 | Test Case # | Test Case Name | Test Case Description | Pre-Conditions | Test Steps | Expected Result |
 |-------------|----------------|----------------------|---------------|------------|-----------------|
 | LS-01 | Language Selection | Check response on selecting a language | Delete Stereums "config.json" | 1) Open Stereum <br> 2) Select a Language | Language should be selected & applied |
-| LS-02 | Language Selection | Check language selection with non-existent language | Stereum opened | 1) Open Stereum <br> 2) Select non-existent language | Error message should be displayed |
-| LS-03 | Language Selection | Check language selection persistence | Language set | 1) Close and reopen Stereum | Language should be persisted |
+| LS-02 | Language Selection - Non Supported | Check language selection with a planned, but not yet supported language | Stereum opened | 1) Open Stereum <br> 2) Select non-existent language | Error message should be displayed |
+| LS-03 | Language Selection - Persistence | Check language selection persistence | Language set | 1) Close and reopen Stereum | Language should be persisted |
 
 <br>
 <br>
 
 ### 2. Login Page
 
+
+
 ##### Login with Password
 | Test Case # | Test Case Name | Test Case Description | Pre Conditions | Test Steps | Expected Result |
 | --- | --- | --- | --- | --- | --- |
 | L-01 | Login (Valid) | Check response on entering valid IP, Username & Password | --- | 1) Enter IP <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | The user successfully logs into their server, landing on the Welcome/Installation Option page |
-| L-02 | Login (Valid) into Existing Node | PRIOR NODE INSTALLED: Check response on entering valid IP, Username & Password | Prior Node Installed | 1) Enter IP <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | The user successfully logs into their server and prior installed Node, landing at the "Node page" |
+| L-02 | Login (Valid) into Existing Node | Check response on entering valid IP, Username & Password with a prior node installed | Prior Node Installed | 1) Enter IP <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | The user successfully logs into their server and prior installed Node, landing at the "Node page" |
 | L-03 | Login (Invalid) | Check response on entering invalid IP, Username or Password | --- | 1) Enter IP <br> 2) Enter username <br> 3) Enter password <br> 4) Click Login | Stereum throws an error message, prompting the user to try again |
 | L-04 | Login (Empty) | Check response on login with empty login details | --- | 1) Click Login | Stereum throws an error message, prompting the user to try again |
 
