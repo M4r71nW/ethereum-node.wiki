@@ -3,13 +3,21 @@ User sets up the node via a desktop (Linux, MacOS, Windows) and receives optiona
 ![image](https://user-images.githubusercontent.com/54934211/178484451-ea7835cc-823a-4e72-a0a2-e6373bb3a9ea.png)
 
 ## Launcher
+The Stereum Launcher GUI is developed using [Vue.js](https://vuejs.org/) for the frontend, which is a JavaScript framework.
+
 Source of `Launcher` is maintained in `./launcher` directory: https://github.com/stereum-dev/ethereum-node/tree/main/launcher
 
-### Scope
+To package and deploy our Stereum Launcher as a standalone Desktop-App we use the [Electron Builder](https://www.electronjs.org/).
+see also: 
+- `./launcher/package.json`
+- [Release Management](Release-Management.md)
+- get the builds here: https://github.com/stereum-dev/ethereum-node/releases
+
+#### SSH: 
 The Launcher connects via SSH to a remote host, see how it works here: [SSH](https://github.com/stereum-dev/ethereum-node/wiki/SSH)
 
 Furthermore it runs commands only users would run, e. g.:
-- Setup of a node: Write service configuration files according to user input
+- Setup of a node: Write service configuration files according to user input ([more info](Stereum-Ansible-Roles.md#setup))
 - Open SSH ports: Make Grafana, etc. easily accessible to the user
 
 ## Services (Docker container)
