@@ -24,9 +24,15 @@ Furthermore it runs commands only users would run, e. g.:
 
 #### automated-setup:
 when logged-in and connected via ssh to your remote-host, stereum-launcher, configures your remote-System based on the choices you made in the installer-menu of the launcher-gui.
-In Order to do that fully automated, the launcher uses [ansible](https://www.ansible.com/) playbooks. 
+In Order to do that fully automated, the launcher uses [ansible](https://www.ansible.com/) playbooks: 
 - `./controls/roles/setup`
 - [default setup tasks](Stereum-Ansible-Roles#setup)
+- [setup ufw firewall](Stereum-Ansible_Roles#configure-firewall)
+    - ufw firewall settings are made automatic based on your current node arrangements. look it up using this command on your remote-host: `sudo ufw status`
+- You can find launcher logs here: 
+    - on Linux: ~/.config/stereum-launcher/logs/main.log
+    - on macOS: ~/Library/Logs/stereum-launcher/main.log
+    - on Windows: %USERPROFILE%\AppData\Roaming\stereum-launcher\logs\main.log
 
 ## Services (Docker container)
 Stereum uses [Docker](https://www.docker.com/) for managing the different services needed in order to run an Ethereum full node and more. Each of these services managed by Stereum got a configuration file in `/etc/stereum/services/` with all parameters needed to run this specific. This enables Stereum to stop and start services for [unattended updates](https://github.com/stereum-dev/ethereum-node/wiki/Unattended-Updates) & maintenance without the help of Launcher.
