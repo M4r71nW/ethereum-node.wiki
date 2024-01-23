@@ -18,7 +18,7 @@ see also:
 #### SSH/login: 
 The Launcher connects via SSH to a remote host, see how it works here: [SSH](SSH)
 
-Furthermore it runs commands only users would run, e. g.:
+Using ssh protocol the Launcher will login into your remote host with the credentials you provided in the login-screen. Then being logged in, it runs commands only users would run, e. g.:
 - Setup of a node: Write service configuration files according to user input ([more info](Stereum-Ansible-Roles#setup))
 - Open SSH ports: Make Grafana, etc. easily accessible to the user
 
